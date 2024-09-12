@@ -1,0 +1,9 @@
+Group Members:
+Isha Tanwar
+Cameron Cosbey
+Kaitlyn Rafter
+Treesa Sabu
+
+Communication:
+Discord
+
