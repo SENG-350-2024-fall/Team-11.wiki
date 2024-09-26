@@ -510,5 +510,5 @@ Primary Actor: Admin
 **Issues**  
 - Managing potential conflicts when multiple Admins update configurations simultaneously.
 
-## **3. Contributions**
+# **3. Contributions**
 
