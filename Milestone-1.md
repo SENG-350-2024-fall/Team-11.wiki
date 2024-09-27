@@ -1,6 +1,5 @@
 Welcome to the Team-11 wiki!
 
-
 ![Medical information System use case diagram drawio](https://github.com/SENG-350-2024-fall/Team-11/blob/7cd72ef57fbe6b5f47fc4a78bfed3a7e3877d810/Medical%20information%20System%20use%20case%20diagram.drawio.png)
 
 [Edit diagram](https://app.diagrams.net/?mode=github#HSENG-350-2024-fall%2FTeam-11%2Fmain%2FMedical%20information%20System%20use%20case%20diagram.drawio.png)
@@ -25,12 +24,12 @@ Welcome to the Team-11 wiki!
 
 ---
 
-Patient
-Register: Sign up for the Mister Ed system to create a personal profile.
-Undergo Virtual Triage (VT): Complete an online assessment to determine the urgency of their condition.
-Choose Options: Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline.
-Log In/Log Out: Access the system to update personal information, check triage results, and log out when done.
-Receive Notifications: Get alerts about the best time and location to visit the ED if necessary.
+### Patient <br>
+#### Register: Sign up for the Mister Ed system to create a personal profile. <br>
+#### Undergo Virtual Triage (VT): Complete an online assessment to determine the urgency of their condition. <br>
+#### Choose Options: Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline. <br>
+#### Log In/Log Out: Access the system to update personal information, check triage results, and log out when done. <br>
+#### Receive Notifications: Get alerts about the best time and location to visit the ED if necessary. <br>
 
 
 | Use Case     | 1.1 Patient registers account                                                                                                                                                                                                                                                                                      |
