@@ -159,80 +159,26 @@ Receive Notifications: Get alerts about the best time and location to visit the 
 | Issues       | What if the provider is unavailable due to scheduling or time zone differences?                                             |
 
 
-**Use Case**  
-6.1 Admin_Log_in
+| Use Case     | 6.1 Admin_Log_in                                                                                                            |
+|--------------|-----------------------------------------------------------------------------------------------------------------------------|
+| Description  | Process for Admin to securely log into the Mister Ed system.                                                                 |
+| Actors       | Admin (primary)                                                                                                             |
+| Assumptions  | Admin has valid credentials and MFA is enabled.                                                                              |
+| Steps        | 1. Admin navigates to the login page.<br>2. Enters username and password.<br>3. System verifies credentials.<br>IF correct THEN MFA prompts.<br>4. Admin enters code.<br>5. System grants access.<br>ELSE error and retry or reset password options. |
+| Variations   | IF MFA is disabled, proceed directly to dashboard.<br>Account may be temporarily locked after repeated failed attempts.      |
+| NF           | Security: All credentials must be encrypted.<br>Performance: Login including MFA should take no more than 10 seconds.       |
+| Issues       | How should the system handle repeated failed login attempts?                                                                |
 
-**Description**  
-Process for an Admin to securely log into the Mister Ed system to access patient prescriptions and other essential data.
+| Use Case     | 6.2 Admin_Log_Out                                                                                                           |
+|--------------|-----------------------------------------------------------------------------------------------------------------------------|
+| Description  | Admin logs out of the system to securely end the session.                                                                    |
+| Actors       | Admin (primary)                                                                                                              |
+| Assumptions  | Admin is logged into the system.                                                                                             |
+| Steps        | 1. Admin selects the “Logout” option.<br>2. System ends session.<br>3. Redirects to login page.<br>4. Clears session data.<br>5. Admin receives confirmation. |
+| Variations   | Admin may be automatically logged out after inactivity.                                                                      |
+| NF           | Security: Logout must clear session information.<br>Performance: Logout should take no longer than 5 seconds.               |
+| Issues       | What happens if Admin forgets to log out on a shared device?                                                                |
 
-**Actors**  
-Admin (primary)
-
-**Assumptions**  
-- Admin has valid credentials and accounts within the Mister Ed system.  
-- Multi-factor authentication (MFA) is enabled for enhanced security.  
-- The system is accessible and functioning properly.
-
-**Steps**  
-1. Admin navigates to the Mister Ed system login page.  
-2. Admin enters their username and password.  
-3. The system verifies the credentials.  
-4. **IF** the credentials are correct **THEN**  
-   4.1 The system prompts for MFA (e.g., an authentication code sent via SMS or an authenticator app).  
-   4.2 Admin enters the authentication code.  
-   4.3 The system grants access to the Admin’s dashboard.  
-5. **IF** the credentials or MFA code are incorrect **THEN**  
-   5.1 The system displays an error message and allows the Admin to retry.  
-   5.2 The Admin may select the "Forgot Password" option to reset their password if needed.
-
-**Variations**  
-- If MFA is disabled or not required, the system will proceed directly to the dashboard after credential verification.  
-- The Admin may attempt to log in multiple times if they fail, and after a number of failed attempts, the system may temporarily lock the account for security reasons.  
-- Password reset functionality may send an email to the Admin with instructions for resetting their password.
-
-**Non-Functional Requirements**  
-- Security: All login credentials and authentication codes must be transmitted over encrypted connections (e.g., HTTPS).  
-- Performance: The login process, including MFA, should take no longer than 10 seconds.  
-- Availability: The system should be accessible 24/7.
-
-**Issues**  
-- How should the system handle repeated failed login attempts?  
-- What should happen if the Admin does not have access to their MFA device?  
-- Should the system alert Admins if there are login attempts from unknown locations or devices?
-
----
-
-**Use Case**  
-6.2 Admin_Log_Out
-
-**Description**  
-Admin logs out of the Mister Ed system to securely end their session and prevent unauthorized access.
-
-**Actors**  
-Admin (primary)
-
-**Assumptions**  
-- The Admin is logged into the system and has completed their tasks.  
-- The system requires an explicit logout to end the session.
-
-**Steps**  
-1. Admin selects the “Logout” option from the system’s menu.  
-2. The system ends the active session and logs out the Admin.  
-3. The system redirects the Admin to the login page.  
-4. The system ensures that no session data or personal information is stored on the device or browser, clearing cookies and temporary data.  
-5. Admin receives confirmation that the logout was successful.
-
-**Variations**  
-- The Admin may be automatically logged out after a period of inactivity (e.g., 15 minutes of no activity).
-
-**Non-Functional Requirements**  
-- Security: Logout actions must completely clear session information and prevent re-access without a new login.  
-- Performance: The logout process should take no longer than 5 seconds.
-
-**Issues**  
-- What happens if an Admin forgets to log out and leaves the system active on a shared device?
-
----
 
 **Use Case**  
 6.3 Manage_User_Accounts
