@@ -1,9 +1,3 @@
-Welcome to the Team-11 wiki!
-
-![Medical information System use case diagram drawio](https://github.com/SENG-350-2024-fall/Team-11/blob/7cd72ef57fbe6b5f47fc4a78bfed3a7e3877d810/Medical%20information%20System%20use%20case%20diagram.drawio.png)
-
-[Edit diagram](https://app.diagrams.net/?mode=github#HSENG-350-2024-fall%2FTeam-11%2Fmain%2FMedical%20information%20System%20use%20case%20diagram.drawio.png)
-
 # **1. System Description**
 Emergency departments (EDs) are often overwhelmed, leading to long wait times, delayed care, and stressed healthcare providers. Many visits are for conditions that could be managed elsewhere, adding unnecessary strain to the system. The Mister ED system addresses these challenges by offering a virtual triage platform that allows potential ED patients to assess their symptoms from home. This triage process provides treatment recommendations that could include visiting the ED or pursuing other care options, such as consulting a GP, managing symptoms with over-the-counter medications, or contacting a nurse/clinician hotline.<br><br> 
 The Mister ED system is designed to reduce crowded and overloaded emergency departments. By directing patients to other treatment options where appropriate, the system helps to reduce wait times and patient load in emergency rooms. In addition to preventing unnecessary visits, virtual triage allows patients to complete assessments from home, empowering them to make informed decisions about their care.<br> <br> 
