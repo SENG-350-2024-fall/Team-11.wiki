@@ -18,10 +18,11 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 
 ## **Primary Actors**
 ### - **Patient** <br>
-Undergo Virtual Triage (VT): Complete an online assessment to determine the urgency of their condition. <br>
-Choose Options: Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline. <br>
-Log In/Log Out: Access the system to update personal information, check triage results, and log out when done. <br>
-Receive Notifications: Get alerts about the best time and location to visit the ED if necessary. <br>
+**Register:** Create an account with Mister Ed System if using first time. <br>
+**Log In/Log Out:** Access the system to update personal information, check triage results, and log out when done. <br>
+**Undergo Virtual Triage (VT):** Complete an online assessment to determine the urgency of their condition. <br>
+**Choose Options:** Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline. <br>
+**Receive Notifications:** Get alerts about the best time and location to visit the ED if necessary. <br>
 
 
 | Use Case     | 1.1 Patient registers account                                                                                                                                                                                                                                                                                      |
