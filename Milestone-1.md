@@ -10,21 +10,7 @@ Welcome to the Team-11 wiki!
 # **2. Use Case View**
 
 ## **Primary Actors**
-- **Patient**
-
-- **Emergency Department (ED)**
-
-- **Primary Care Clinic (GP)**
-
-- **Nurse**
-
-- **Chemist**
-
-- **Admin**
-
----
-
-### Patient <br>
+- **Patient** <br>
 Undergo Virtual Triage (VT): Complete an online assessment to determine the urgency of their condition. <br>
 Choose Options: Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline. <br>
 Log In/Log Out: Access the system to update personal information, check triage results, and log out when done. <br>
@@ -85,6 +71,21 @@ Receive Notifications: Get alerts about the best time and location to visit the 
 | Non-Functional Requirements  | N/A                                                                                                          |
 | Issues       | What if the system is down? What if something happens to the internet connection during the log out process? |
 
+
+- **Emergency Department (ED)**
+
+- **Primary Care Clinic (GP)**
+
+- **Nurse**
+
+- **Chemist** <br>
+Chemist_Log_in <br>
+Chemist_Log_Out <br>
+Receive_Prescriptions: Get notified of prescriptions from GPs or EDs for patients. <br>
+Dispense_Medication: Provide prescribed medications to patients. <br>
+Offer_Advice: Give advice on over-the-counter medications and their proper use. <br>
+Filter_Prescriptions: filter and organize prescriptions based on various criteria (e.g., urgency, medication type, or prescription status)
+Coordinate_with_Healthcare_providers: Communicate with GPs and EDs about patient prescriptions and any potential issues. <br>
 
 | Use Case    | 5.1 Chemist_Log_in                                                                                                                                                                    |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -156,6 +157,16 @@ Receive Notifications: Get alerts about the best time and location to visit the 
 | Non-Functional Requirements  | Availability: System must operate 24/7.<br>Reliability: Secure, uninterrupted communication.                                |
 | Issues       | What if the provider is unavailable due to scheduling or time zone differences?                                             |
 
+
+- **Admin**
+
+Admin_Log_in <br>
+Admin_Log_out <br>
+View User Accounts: Admin views user accounts within the Mister Ed system. <br>
+Add User Account: Admin adds new user accounts to the Mister Ed system. <br>
+Disable/Delete User Account: Admin disables or deletes user accounts within the Mister Ed system. <br>
+View_Audit_logs: Admin views audit logs to monitor user activities and system changes. <br>
+Update_System_Configuration: Admin updates system settings, including notification preferences, user roles, and triage protocols. <br>
 
 | Use Case     | 6.1 Admin_Log_in                                                                                                                                                                                                                                                                                                                  |
 |--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
