@@ -247,4 +247,4 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | Issues       | Managing potential conflicts when multiple Admins update configurations simultaneously.                                                                                                                                                                                                                  |
 
 # **3. Contributions**
-Isha Tanwar - Responsible for some parts of the system description, and for completing the textual descriptions and use case diagrams for the Chemist and Admin actors.
+**Isha Tanwar -** Responsible for some parts of the system description, and for completing the textual descriptions and use case diagrams for the Chemist and Admin actors.
