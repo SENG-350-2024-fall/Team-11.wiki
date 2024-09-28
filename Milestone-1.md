@@ -87,13 +87,13 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 ### - **Nurse**
 
 ### - **Chemist** <br>
-Chemist_Log_in <br>
-Chemist_Log_Out <br>
-Receive_Prescriptions: Get notified of prescriptions from GPs or EDs for patients. <br>
-Dispense_Medication: Provide prescribed medications to patients. <br>
-Offer_Advice: Give advice on over-the-counter medications and their proper use. <br>
-Filter_Prescriptions: filter and organize prescriptions based on various criteria (e.g., urgency, medication type, or prescription status)
-Coordinate_with_Healthcare_providers: Communicate with GPs and EDs about patient prescriptions and any potential issues. <br>
+**Chemist_Log_in:** Log into the Mister Ed System account.<br>
+**Chemist_Log_Out:** Log out of the Mister Ed System account. <br>
+**Receive_Prescriptions:** Get notified of prescriptions from GPs or EDs for patients. <br>
+**Dispense_Medication:** Provide prescribed medications to patients. <br>
+**Offer_Advice:** Give advice on over-the-counter medications and their proper use. <br>
+**Filter_Prescriptions:** filter and organize prescriptions based on various criteria (e.g., urgency, medication type, or prescription status)
+**Coordinate_with_Healthcare_providers:** Communicate with GPs and EDs about patient prescriptions and any potential issues. <br>
 
 | Use Case    | 5.1 Chemist_Log_in                                                                                                                                                                    |
 |-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -168,13 +168,13 @@ Coordinate_with_Healthcare_providers: Communicate with GPs and EDs about patient
 
 ### - **Admin**
 
-Admin_Log_in <br>
-Admin_Log_out <br>
-View User Accounts: Admin views user accounts within the Mister Ed system. <br>
-Add User Account: Admin adds new user accounts to the Mister Ed system. <br>
-Disable/Delete User Account: Admin disables or deletes user accounts within the Mister Ed system. <br>
-View_Audit_logs: Admin views audit logs to monitor user activities and system changes. <br>
-Update_System_Configuration: Admin updates system settings, including notification preferences, user roles, and triage protocols. <br>
+**Admin_Log_in:** Log into the system<br>
+**Admin_Log_out:** Log out of the system<br>
+**View User Accounts:** View user accounts within the Mister Ed system. <br>
+**Add User Account:** Add new user accounts to the Mister Ed system. <br>
+**Disable/Delete User Account:** Disable or delete user accounts within the Mister Ed system. <br>
+**View_Audit_logs:** View audit logs to monitor user activities and system changes. <br>
+**Update_System_Configuration:** Admin updates system settings, including notification preferences, user roles, and triage protocols. <br>
 
 | Use Case     | 6.1 Admin_Log_in                                                                                                                                                                                                                                                                                                                  |
 |--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -231,7 +231,7 @@ Update_System_Configuration: Admin updates system settings, including notificati
 | Description  | Admin views audit logs to monitor user activities and system changes.                                                                                                                                                                                                          |
 | Actors       | Primary Actor: Admin                                                                                                                                                                                                                                                           |
 | Assumptions  | Admin has access to audit logs and is logged in.                                                                                                                                                                                                                               |
-| Steps        | 1. Admin navigates to the “Audit Logs” section. <br>2. Admin selects filters (e.g., date range, user type) to narrow down the logs. <br>3. Admin reviews the logs, looking for specific actions or anomalies. <br>4. IF suspicious activity is detected THEN <br>4.1 Admin marks the activity for further review. <br>4.2 Admin may initiate follow-up actions (e.g., password reset, user suspension). |
+| Steps        | 1. Admin navigates to the “Audit Logs” section. <br>2. Admin selects filters (e.g., date range, user type) to narrow down the logs. <br>3. Admin reviews the logs, looking for specific actions or anomalies. <br>4. **IF** suspicious activity is detected **THEN** <br>4.1 Admin marks the activity for further review. <br>4.2 Admin may initiate follow-up actions (e.g., password reset, user suspension). |
 | Variations   | Admin can export logs for offline review or compliance purposes.                                                                                                                                                                                                               |
 |Non-Functional Requirements   | Performance: Logs should be accessible with minimal delay, even for large data sets. <br>Security: Only authorized Admins should be able to view or export logs.                                                                                                                                                     |
 | Issues       | How to handle logs that become too large over time? Archival or auto-cleanup policies may be needed.                                                                                                                                                                           |
@@ -241,7 +241,7 @@ Update_System_Configuration: Admin updates system settings, including notificati
 | Description  | Admin updates system settings, including notification preferences, user roles, and triage protocols.                                                                                                                                                                                                    |
 | Actors       | Primary Actor: Admin                                                                                                                                                                                                                                                                                     |
 | Assumptions  | Admin is logged in and has permissions to modify system settings.                                                                                                                                                                                                                                        |
-| Steps        | 1. Admin accesses the “System Configuration” menu. <br>2. Admin selects the module to update (e.g., Notifications, Triage Protocols). <br>3. REPEAT <br>4.1 Admin makes the required changes (e.g., update notification frequency). <br>4.2 Admin reviews and validates the changes. <br>4.3 Admin saves the changes. <br>4.4 The system confirms the update was successful. <br> UNTIL all desired configurations are updated. |
+| Steps        | 1. Admin accesses the “System Configuration” menu. <br>2. Admin selects the module to update (e.g., Notifications, Triage Protocols). <br>3. **REPEAT** <br>3.1 Admin makes the required changes (e.g., update notification frequency). <br>3.2 Admin reviews and validates the changes. <br>3.3 Admin saves the changes. <br>3.4 The system confirms the update was successful. <br> **UNTIL** all desired configurations are updated. |
 | Variations   | Some settings may require a system restart or refresh to take effect.                                                                                                                                                                                                                                    |
 | Non-Functional Requirements  | Reliability: Configuration changes should not disrupt ongoing system operations. <br>Traceability: All changes should be logged with timestamps for audit purposes.                                                                                                                                                                            |
 | Issues       | Managing potential conflicts when multiple Admins update configurations simultaneously.                                                                                                                                                                                                                  |
