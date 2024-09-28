@@ -80,42 +80,44 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | Issues       | What if the system is down? What if something happens to the internet connection during the log out process? |
 
 
-### - **Emergency Department (ED)**
+### - **Emergency Department (ED)** <br>
+**Log In:** Access the system to view patient registrations and triage results (Use Case same as **6.1 Admin_Log_in**) <br>
+**Log out:** Log out from Mister Ed System (Use case same as **6.2 Admin_Log_out**) <br>
+**Manage Patient Flow:** Prioritize and manage patient visits based on triage results. <br>
+**Update Status:** Provide real-time updates on ED load and patient status. <br>
+**Communicate with Patients:** Send notifications to patients about their appointment times and any changes. <br>
+**Generate Reports:** Create reports on patient flow, triage outcomes, and ED performance. <br>
 
-### - **Primary Care Clinic (GP)**
+### - **Primary Care Clinic (GP)** <br>
+**Log In:** Access the system to view patient registrations and triage results (Use Case same as **6.1 Admin_Log_in**) <br>
+**Log out:** Log out from Mister Ed System (Use case same as **6.2 Admin_Log_out**) <br>
+**Receive Referrals:** Get notified when patients are directed to them instead of the ED. <br>
+**Access Patient History:** Review patient history and triage results to provide informed care. <br>
+**Provide Care:** Offer appropriate medical care based on the patient’s needs. <br>
+**Update Patient Records:** Keep patient records updated with the care provided. <br>
+**Communicate with ED:** Coordinate with the ED for any necessary follow-up or referrals. <br>
 
-### - **Nurse**
+
+### - **Nurse** <br>
+**Log In:** Access the system to view patient registrations and triage results (Use Case same as **6.1 Admin_Log_in**) <br>
+**Log out:** Log out from Mister Ed System (Use case same as **6.2 Admin_Log_out**) <br>
+**Assist with Triage:** Help in the virtual triage process if needed. <br>
+**Follow Up:** Check in with patients who have been triaged virtually to ensure they are following the recommended course of action. <br>
+**Create in-person appointments:** Create in-person appointment for the patient over the phone calls or internet. <br>
+**Update Patient Status:** Record any changes in patient condition or treatment. <br>
+**Coordinate Care:** Work with GPs and EDs to ensure patients receive the appropriate care. <br>
 
 ### - **Chemist** <br>
-**Chemist_Log_in:** Log into the Mister Ed System account.<br>
-**Chemist_Log_Out:** Log out of the Mister Ed System account. <br>
+**Chemist_Log_in:** Log into the Mister Ed System account (Use Case same as **6.1 Admin_Log_in**)<br>
+**Chemist_Log_Out:** Log out of the Mister Ed System account (Use case same as **6.2 Admin_Log_out**) <br>
 **Receive_Prescriptions:** Get notified of prescriptions from GPs or EDs for patients. <br>
 **Dispense_Medication:** Provide prescribed medications to patients. <br>
 **Offer_Advice:** Give advice on over-the-counter medications and their proper use. <br>
 **Filter_Prescriptions:** filter and organize prescriptions based on various criteria (e.g., urgency, medication type, or prescription status)
 **Coordinate_with_Healthcare_providers:** Communicate with GPs and EDs about patient prescriptions and any potential issues. <br>
 
-| Use Case    | 5.1 Chemist_Log_in                                                                                                                                                                    |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Description | Process for a Chemist/Pharmacist to securely log into the Mister Ed system to access patient prescriptions and other essential data.                                                  |
-| Actors      | Chemist (primary)                                                                                                                                                                     |
-| Assumptions | Chemists have valid credentials and accounts within the Mister Ed system.<br>Multi-factor authentication (MFA) is enabled for enhanced security.<br>The system is accessible and functioning properly. |
-| Steps       | 1. Chemist navigates to the Mister Ed system login page.<br>2. Chemist enters their username and password.<br>3. The system verifies the credentials.<br>4. **IF the credentials are correct THEN**<br>&emsp;4.1 The system prompts for MFA (e.g., an authentication code sent via SMS or an authenticator app).<br>&emsp;4.2 Chemist enters the authentication code.<br>&emsp;4.3 The system grants access to the Chemist’s dashboard, showing options such as "View Prescriptions" or "Filter Prescriptions." <br>5. **IF the credentials or MFA code are incorrect THEN**<br>&emsp;5.1 The system displays an error message and allows the Chemist to retry.<br>&emsp;5.2 The Chemist may select the "Forgot Password" option to reset their password if needed. |
-| Variations  | - If MFA is disabled or not required, the system will proceed directly to the dashboard after credential verification.<br>- The Chemist may attempt to log in multiple times if they fail, and after a number of failed attempts, the system may temporarily lock the account for security reasons.<br>- Password reset functionality may send an email to the Chemist with instructions for resetting their password. |
-|Non-Functional Requirements   | - Security: All login credentials and authentication codes must be transmitted over encrypted connections (e.g., HTTPS).<br>- Performance: The login process, including MFA, should take no longer than 10 seconds.<br>- Availability: The system should be accessible 24/7. |
-| Issues      | - How should the system handle repeated failed login attempts?<br>- What should happen if the Chemist does not have access to their MFA device?<br>- Should the system alert Chemists if there are login attempts from unknown locations or devices? |
 
-| Use Case     | 5.2 Chemist_Log_Out                                                                                                          |
-|--------------|-----------------------------------------------------------------------------------------------------------------------------|
-| Description  | Chemist/Pharmacist logs out of the Mister Ed system to securely end their session and prevent unauthorized access.           |
-| Actors       | Chemist (primary)                                                                                                            |
-| Assumptions  | Chemist is logged into the system and has completed their tasks.<br>System requires explicit logout to end the session.      |
-| Steps        | 1. Chemist selects the “Logout” option from the system’s menu.<br>2. System ends the session and logs out the Chemist.<br>3. System redirects Chemist to the login page.<br>4. System clears session data, cookies, and temporary data.<br>5. Chemist receives confirmation that the logout was successful. |
-| Variations   | Chemist may be automatically logged out after a period of inactivity (e.g., 15 minutes of no activity).                      |
-|Non-Functional Requirements  | Security: Logout actions must completely clear session information.<br>Performance: Logout should take no longer than 5 seconds. |
-| Issues       | What happens if a Chemist forgets to log out and leaves the system active on a shared device?                                |
-
-| Use Case     | 5.3 Receive_Prescriptions                                                                                                    |
+| Use Case     | 5.1 Receive_Prescriptions                                                                                                    |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Description  | Receive prescriptions from Primary Care Clinics or Emergency Departments after virtual triage.                               |
 | Actors       | Chemist (primary), Primary Care Clinics, Emergency Departments                                                              |
@@ -125,7 +127,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 |Non-Functional Requirements  | Performance: Notifications must be received within 5 minutes of prescription generation.<br>Fault Tolerance: System must handle failures without data loss. |
 | Issues       | What protocol should be followed if immediate modification of the prescription is required?                                  |
 
-| Use Case     | 5.4 Dispense_Medication                                                                                                      |
+| Use Case     | 5.2 Dispense_Medication                                                                                                      |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Description  | Dispense medication after reviewing and approving a prescription received via the Mister Ed system.                          |
 | Actors       | Chemist (primary), Primary Care Clinics, Emergency Departments, Patient                                                     |
@@ -135,7 +137,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 |Non-Functional Requirements  | Performance: Dispensing must be confirmed within 2 minutes of preparation.<br>Reliability: System logging must be 100% accurate. |
 | Issues       | How should the system handle stock discrepancies between physical inventory and system data?                                 |
 
-| Use Case     | 5.5 Offer_Advice                                                                                                             |
+| Use Case     | 5.3 Offer_Advice                                                                                                             |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Description  | Give advice on OTC medications and their use after virtual triage.                                                           |
 | Actors       | Chemist (primary), Patient                                                                                                   |
@@ -145,7 +147,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 |Non-Functional Requirements  | Performance: Urgent advice requests should be addressed within 5 minutes.<br>Security: Communications must be encrypted.     |
 | Issues       | What should the protocol be if the patient disagrees with or questions the advice?                                           |
 
-| Use Case     | 5.6 Filter_Prescriptions                                                                                                     |
+| Use Case     | 5.4 Filter_Prescriptions                                                                                                     |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Description  | Filter and organize prescriptions based on criteria within the Mister Ed system.                                             |
 | Actors       | Chemist (primary)                                                                                                            |
@@ -155,7 +157,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | NF           | Performance: Filtering should take no more than 2 seconds.<br>Usability: Filters must be configurable and customizable.      |
 | Issues       | Should the system recommend filters based on time-sensitive prescriptions or preferences?                                    |
 
-| Use Case     | 5.7 Coordinate_with_Healthcare_providers                                                                                    |
+| Use Case     | 5.5 Coordinate_with_Healthcare_providers                                                                                    |
 |--------------|-----------------------------------------------------------------------------------------------------------------------------|
 | Description  | Communicate with EDs or Clinics to resolve prescription or medication availability issues.                                   |
 | Actors       | Chemist (primary), Primary Care Clinics, Emergency Departments                                                              |
