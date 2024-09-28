@@ -10,7 +10,7 @@ Welcome to the Team-11 wiki!
 # **2. Use Case View**
 
 ## **Primary Actors**
-- **Patient** <br>
+### - **Patient** <br>
 Undergo Virtual Triage (VT): Complete an online assessment to determine the urgency of their condition. <br>
 Choose Options: Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline. <br>
 Log In/Log Out: Access the system to update personal information, check triage results, and log out when done. <br>
@@ -72,13 +72,13 @@ Receive Notifications: Get alerts about the best time and location to visit the 
 | Issues       | What if the system is down? What if something happens to the internet connection during the log out process? |
 
 
-- **Emergency Department (ED)**
+### - **Emergency Department (ED)**
 
-- **Primary Care Clinic (GP)**
+### - **Primary Care Clinic (GP)**
 
-- **Nurse**
+### - **Nurse**
 
-- **Chemist** <br>
+### - **Chemist** <br>
 Chemist_Log_in <br>
 Chemist_Log_Out <br>
 Receive_Prescriptions: Get notified of prescriptions from GPs or EDs for patients. <br>
@@ -158,7 +158,7 @@ Coordinate_with_Healthcare_providers: Communicate with GPs and EDs about patient
 | Issues       | What if the provider is unavailable due to scheduling or time zone differences?                                             |
 
 
-- **Admin**
+### - **Admin**
 
 Admin_Log_in <br>
 Admin_Log_out <br>
