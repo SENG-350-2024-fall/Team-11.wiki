@@ -25,11 +25,10 @@ Welcome to the Team-11 wiki!
 ---
 
 ### Patient <br>
-#### Register: Sign up for the Mister Ed system to create a personal profile. <br>
-#### Undergo Virtual Triage (VT): Complete an online assessment to determine the urgency of their condition. <br>
-#### Choose Options: Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline. <br>
-#### Log In/Log Out: Access the system to update personal information, check triage results, and log out when done. <br>
-#### Receive Notifications: Get alerts about the best time and location to visit the ED if necessary. <br>
+Undergo Virtual Triage (VT): Complete an online assessment to determine the urgency of their condition. <br>
+Choose Options: Based on the VT results, decide whether to visit the ED, go to a GP, take over-the-counter medication, or contact a nurse/clinician hotline. <br>
+Log In/Log Out: Access the system to update personal information, check triage results, and log out when done. <br>
+Receive Notifications: Get alerts about the best time and location to visit the ED if necessary. <br>
 
 
 | Use Case     | 1.1 Patient registers account                                                                                                                                                                                                                                                                                      |
@@ -223,7 +222,7 @@ Welcome to the Team-11 wiki!
 | Description  | Admin updates system settings, including notification preferences, user roles, and triage protocols.                                                                                                                                                                                                    |
 | Actors       | Primary Actor: Admin                                                                                                                                                                                                                                                                                     |
 | Assumptions  | Admin is logged in and has permissions to modify system settings.                                                                                                                                                                                                                                        |
-| Steps        | 1. Admin accesses the “System Configuration” menu. <br>2. Admin selects the module to update (e.g., Notifications, Triage Protocols). <br>3. REPEAT <br>4.1 Admin makes the required changes (e.g., update notification frequency). <br>4.2 Admin reviews and validates the changes. <br>4.3 Admin saves the changes. <br>4.4 The system confirms the update was successful. <br>5. UNTIL all desired configurations are updated. |
+| Steps        | 1. Admin accesses the “System Configuration” menu. <br>2. Admin selects the module to update (e.g., Notifications, Triage Protocols). <br>3. REPEAT <br>4.1 Admin makes the required changes (e.g., update notification frequency). <br>4.2 Admin reviews and validates the changes. <br>4.3 Admin saves the changes. <br>4.4 The system confirms the update was successful. <br> UNTIL all desired configurations are updated. |
 | Variations   | Some settings may require a system restart or refresh to take effect.                                                                                                                                                                                                                                    |
 | Non-Functional Requirements  | Reliability: Configuration changes should not disrupt ongoing system operations. <br>Traceability: All changes should be logged with timestamps for audit purposes.                                                                                                                                                                            |
 | Issues       | Managing potential conflicts when multiple Admins update configurations simultaneously.                                                                                                                                                                                                                  |
