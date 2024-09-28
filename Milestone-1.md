@@ -12,6 +12,8 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 
 ## **Primary Actors**
 ### - **Patient** <br>
+![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/f2a378f28a7ef6c0dbe36936acddb98318b9cfcb/milestone1/Patient%20Use%20Case%20Diagram.drawio.png) <br>
+![Use_Case_Diagram_Error](https://github.com/SENG-350-2024-fall/Team-11/blob/403d8b6681d988f62fe36cdf13b3be58576b1488/milestone1/Patient_Diagram.png) <br>
 **Register:** Create an account with Mister Ed System if using first time. <br>
 **Log In/Log Out:** Access the system to update personal information, check triage results, and log out when done. <br>
 **Undergo Virtual Triage (VT):** Complete an online assessment to determine the urgency of their condition. <br>
@@ -245,4 +247,4 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | Issues       | Managing potential conflicts when multiple Admins update configurations simultaneously.                                                                                                                                                                                                                  |
 
 # **3. Contributions**
-
+Isha Tanwar - Responsible for some parts of the system description, and for completing the textual descriptions and use case diagrams for the Chemist and Admin actors.
