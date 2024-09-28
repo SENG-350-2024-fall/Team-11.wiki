@@ -167,7 +167,8 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 
 
 ### - **Admin** <br>
-![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/ece37c5de35e9ede3c4317d710b387cce1290b6d/milestone1/Admin_Diagram.png) <br>
+![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/fec1cb92fad87209e688307ecec38f1696c68420/milestone1/Admin%20Use%20Case%20Diagam.drawio.png) <br>
+![Use_Case_Diagram_Error](https://github.com/SENG-350-2024-fall/Team-11/blob/ece37c5de35e9ede3c4317d710b387cce1290b6d/milestone1/Admin_Diagram.png) <br>
 **Admin_Log_in:** Log into the system<br>
 **Admin_Log_out:** Log out of the system<br>
 **View User Accounts:** View user accounts within the Mister Ed system. <br>
