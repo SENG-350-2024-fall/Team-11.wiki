@@ -5,7 +5,14 @@ Welcome to the Team-11 wiki!
 [Edit diagram](https://app.diagrams.net/?mode=github#HSENG-350-2024-fall%2FTeam-11%2Fmain%2FMedical%20information%20System%20use%20case%20diagram.drawio.png)
 
 # **1. System Description**
-
+Emergency departments (EDs) are often overwhelmed, leading to long wait times, delayed care, and stressed healthcare providers. Many visits are for conditions that could be managed elsewhere, adding unnecessary strain to the system. The Mister ED system addresses these challenges by offering a virtual triage platform that allows potential ED patients to assess their symptoms from home. This triage process provides treatment recommendations that could include visiting the ED or pursuing other care options, such as consulting a GP, managing symptoms with over-the-counter medications, or contacting a nurse/clinician hotline.<br><br> 
+The Mister ED system is designed to reduce crowded and overloaded emergency departments. By directing patients to other treatment options where appropriate, the system helps to reduce wait times and patient load in emergency rooms. In addition to preventing unnecessary visits, virtual triage allows patients to complete assessments from home, empowering them to make informed decisions about their care.<br> <br> 
+**Objectives:** <br><br>
+**1. Reduce ED Overload:** By prioritizing urgent cases and diverting non-urgent patients to alternative care settings, the system helps alleviate pressure on emergency departments.<br>
+**2. Provide Accessible Virtual Triage:** Patients can remotely assess their condition, receiving tailored recommendations on whether to visit the ED, see a GP, manage with over-the-counter medications, or contact a nurse hotline.<br>
+**3. Improve Patient Outcomes:** By recommending the appropriate level of care, the system ensures timely treatment, reducing unnecessary ED visits and minimizing wait times.<br>
+**4. Offer Alternative Treatment Courses:** These include primary care visits, over-the-counter medication guidance, and consultations via a nurse or clinician hotline, promoting efficient and patient-centered care.<br>
+**5. Enhance Coordination Among Stakeholders:** The Mister ED system connects various healthcare stakeholders, enabling efficient communication and collaboration to improve patient care.<br>
 
 # **2. Use Case View**
 
