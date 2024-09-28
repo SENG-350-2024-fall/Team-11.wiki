@@ -102,6 +102,8 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 **Coordinate Care:** Work with GPs and EDs to ensure patients receive the appropriate care. <br>
 
 ### - **Chemist** <br>
+![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/08ace262bc164ed0faa4d985bfe7e5ec99840ccb/milestone1/Chemist_Diagram.png)
+
 **Chemist_Log_in:** Log into the Mister Ed System account (Use Case same as **6.1 Admin_Log_in**)<br>
 **Chemist_Log_Out:** Log out of the Mister Ed System account (Use case same as **6.2 Admin_Log_out**) <br>
 **Receive_Prescriptions:** Get notified of prescriptions from GPs or EDs for patients. <br>
