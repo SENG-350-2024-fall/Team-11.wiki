@@ -103,6 +103,8 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 **Update Patient Status:** Record any changes in patient condition or treatment. <br>
 **Coordinate Care:** Work with GPs and EDs to ensure patients receive the appropriate care. <br>
 
+![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/main/milestone1/Nurse%20usecase%20diagram.png)
+
 
 ### - **Chemist** <br>
 ![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/08ace262bc164ed0faa4d985bfe7e5ec99840ccb/milestone1/Chemist_Diagram.png)
