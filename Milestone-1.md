@@ -179,15 +179,15 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 
 | Use Case    | 4.1 Assist with Triage                                                                                                                                                                                        |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Description | Nurses assist with triaging patients when they visit clinics.                                                                                                                                                 |
+| Description | Nurses assist with triaging patients when they visit clinics. |                                                                                                                                              
 | Actors      | Nurse (primary) |
-| Assumptions | \-Patients will visit clinic when they need to be triaged in person
-<br> \-Nurses are trained to use the Mister Ed to complete triage <br>  \- Patient will complete online registration before they visit the clinic |                                                                                                                                                                                
-| steps       | 1\. Patient visits clinic <br> 2\. Nurse login to the system <br> 3\. Nurses find patient information in the system using patient name
-<br> 4\. Nurse complete triaging <br> 5\. Nurse logs out |        
+| Assumptions | -Patients will visit clinic when they need to be triaged in person
+<br>-Nurses are trained to use the Mister Ed to complete triage <br>- Patient will complete online registration before they visit the clinic |                                                                                                                                                                                
+| steps       | 1. Patient visits clinic <br> 2. Nurse login to the system <br> 3. Nurses find patient information in the system using patient name
+<br> 4. Nurse complete triaging <br> 5. Nurse logs out |        
 | Variations  | N/A    |                                                                                                                                                                                                       
-| NF          | N/A   |                                                                                                                                                                                                        
-| Issues      | What happens if nurses are not available when patient visit clinic  |             
+| NF          | N/A    |                                                                                                                                                                                                        
+| Issues      | What happens if nurses are not available when patient visit clinic?  |             
 
  
 
