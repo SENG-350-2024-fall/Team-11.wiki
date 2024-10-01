@@ -93,7 +93,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 **Update Patient Records:** Keep patient records updated with the care provided. <br>
 **Communicate with ED:** Coordinate with the ED for any necessary follow-up or referrals. <br>
 
-[diagram here]
+![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/9fe92dc0b3332bcde134e2b7b797d483cda1de8a/milestone1/ClinicDiagram.png)
 
 | Use Case     | 3.1 Clinician Login                                                                                                                                                                                                                                                                                       |
 |--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
