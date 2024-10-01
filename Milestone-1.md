@@ -198,16 +198,16 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | Issues      | What happens if patient is not available when nurse try to contact them?          | 
 
 
-
 | Use Case    |  4.3 Create in-person appointments                                                                                                                                                                                      |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description | Create in-person appointment for the patient over the phone calls                |                                                                                                                                              
 | Actors      | Nurse (primary) <br>Patient |
-| Assumptions | -Nurses always answer clinic hotline number <br> -Patients are already registered and completed virtual triage |                                                                                                                                                                                               | steps       | 1. Patient calls clinic hotline number <br> 2. Nurse answer the call<br> 3. Nurse login to the system <br> 4. Nurse searches for patient information the Mister Ed system using patient name <br> 5. Nurse creates new appointment <br> 6. Nurse updates patient information in the system <br> 7. System sends a message to the patient with appointment details. 
-|        
+| Assumptions | -Nurses always answer clinic hotline number <br> -Patients are already registered and completed virtual triage |                                                                                                                                                                                                   | steps       |1. Patient calls clinic hotline number <br>2. Nurse answer the call <br> 3. Nurse logon to the system|        
 | Variations  |-Nurse may look up the patient details in the system using personal health number <br> -Patients may reach out to nurse via clinic email |                                                                                                                                                                                                       
 | NF          |Performance: All patient requests via clinic hotline number or emails must be answered within 3 hours of request |                                                                                                                                                                                                        
 | Issues      |What happens if nurses are not available to answer calls? | 
+
+
 
 
 
