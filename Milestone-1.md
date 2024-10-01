@@ -388,3 +388,5 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 **Kaitlyn Rafter -** Responsible for some parts of system description and for textual descriptions and use case diagram for Primary Care Clinic actor.
 
 **Treesa Sabu -** Responsible for textual descriptions and use case diagram for Nurse actor.
+
+**Myfanwy Warren -** Responsible for textual description for Patient actor use cases, associated diagram for patient, and partial diagrams for Chemist and Admin.
