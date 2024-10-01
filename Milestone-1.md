@@ -170,22 +170,78 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 **Log In:** Access the system to view patient registrations and triage results (Use Case same as **6.1 Admin_Log_in**) <br>
 **Log out:** Log out from Mister Ed System (Use case same as **6.2 Admin_Log_out**) <br>
 **Assist with Triage:** Help in the virtual triage process if needed. <br>
-**Follow Up:** Check in with patients who have been triaged virtually to ensure they are following the recommended course of action. <br>
-**Create in-person appointments:** Create in-person appointment for the patient over the phone calls or internet. <br>
-**Update Patient Status:** Record any changes in patient condition or treatment. <br>
-**Coordinate Care:** Work with GPs and EDs to ensure patients receive the appropriate care. <br>
+**Follow up with patients:** Nurses follow up with patients who have been triaged to ensure they are following the recommended course of action <br>
+**Create in-person appointments:** Create in-person appointment for the patient over the phone calls. <br>
+**Updates patient medical information:** Records any changes in the patient's condition or treatment.  <br>
+**Check patient wait time:** Nurses can view patient appointment wait time <br>
 
 ![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/main/milestone1/Nurse%20usecase%20diagram.png)
 
 | Use Case    | 4.1 Assist with Triage                                                                                                                                                                                        |
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description | Nurses assist with triaging patients when they visit clinics. |                                                                                                                                              
-| Actors      | Nurse (primary) |
+| Actors      | Nurse (primary) <br>Patient |
 | Assumptions | -Patients will visit clinic when they need to be triaged in person <br> -Nurses are trained to use the Mister Ed to complete triage <br> -Patient will complete online registration before they visit the clinic |                                                                                                                                                                                
 | steps       | 1. Patient visits clinic <br> 2. Nurse login to the system <br> 3. Nurses find patient information in the system using patient name <br> 4. Nurse complete triaging <br> 5. Nurse logs out |        
 | Variations  | N/A    |                                                                                                                                                                                                       
 | NF          | N/A    |                                                                                                                                                                                                        
-| Issues      | What happens if nurses are not available when patient visit clinic?  |             
+| Issues      | What happens if nurses are not available when patient visit clinic?  | 
+
+
+
+| Use Case    | 4.2 Follow up with patients                                                                                                                                                                                        |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description |  Nurses follow up with patients who have been triaged to ensure they are following the recommended course of action                     |                                                                                                                                              
+| Actors      | Nurse (primary) <br>Patient |
+| Assumptions | -Patient is already registered in system and completed virtual triage                            |                                                                                                                                                                                
+| steps       | 1. Nurse logon to the system <br>2. Nurse search for patient information in the system using patient name <br> 3. Nurse contacts the patient using their preferred method of communication <br> 4. Nurse update the system when follow-up is completed   |        
+| Variations  | Nurse may look up the patient details in the system using personal health number  |                                                                                                                                                                                                       
+| NF          | N/A    |                                                                                                                                                                                                        
+| Issues      | What happens if patient is not available when nurse try to contact them?          | 
+
+
+
+| Use Case    |  4.3 Create in-person appointments                                                                                                                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description | Create in-person appointment for the patient over the phone calls                |                                                                                                                                              
+| Actors      | Nurse (primary) <br>Patient |
+| Assumptions | -Nurses always answer clinic hotline number <br> -Patients are already registered and completed virtual triage |                                                                                                                                                                                                   | steps       |1. Patient calls clinic hotline number <br>
+ 2. Nurse answer the call<br>
+ 3. Nurse logon to the system <br>
+4. Nurse searches  for patient information the Mister Ed system using patient name <br>
+ 5, Nurse creates new appointment <br>
+6. Nurse updates patient information in the system <br>
+7. System sends a message to the patient with appointment details. |        
+| Variations  |-Nurse may look up the patient details in the system using personal health number <br> -Patients may reach out to nurse via clinic email |                                                                                                                                                                                                       
+| NF          |Performance: All patient requests via clinic hotline number or emails must be answered within 3 hours of request |                                                                                                                                                                                                        
+| Issues      |What happens if nurses are not available to answer calls? | 
+
+
+
+| Use Case    |   4.4 Updates patient medical information                                                                                                                                                                                      |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description | Nurse records any changes in the patient's condition or treatment |                                                                                                                                              
+| Actors      | Nurse (primary)  |
+| Assumptions | -Nurse have access to the system <br> -Patient have already registered and completed virtual triage |                                                                                                                                                                                
+| steps       | 1. Nurse answers clinic hotline number <br>
+ 2. Nurse logon to the system <br>
+3. Nurse searches  for patient information in the system using patient name <br>
+ 4. Nurse records any new information |        
+| Variations  | - Nurses may add any new information when they call an existing patient for follow-up.   |                                                                                                                                                                                                       
+| NF          |  Auditability: Any modification to patient data must be accurately recorded with a date and time   |                                                                                                                                                                                                        
+| Issues      | How can the system maintain confidentiality of patient data?  | 
+
+
+| Use Case    | 4.5 Check patient wait time                                                                                                                                                                                       |
+| ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Description | Nurses can view patient appointment wait time. |                                                                                                                                              
+| Actors      | Nurse (primary) |
+| Assumptions | Nurses have access to the system to view appointment details <br> -Patients are already registered and completed triage |                                                                                                                                                                                
+| steps       | 1.Nurse logon to system <br> 2.Nurse looks up patient appointment details using patient name <br> 3.Nurse finds the approximate wait time |        
+| Variations  | N/A  |                                                                                                                                                                                                       
+| NF          | Performance: system should update patient wait times in real-time, so nurses can provide accurate information.   |                                                                                                                                                                                                        
+| Issues      | How can the system verify that nurses can only access patient data necessary for their role? | 
+
 
  
 
