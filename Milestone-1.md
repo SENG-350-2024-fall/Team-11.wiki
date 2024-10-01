@@ -182,9 +182,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | Description | Nurses assist with triaging patients when they visit clinics. |                                                                                                                                              
 | Actors      | Nurse (primary) <br>Patient |
 | Assumptions | -Patients will visit clinic when they need to be triaged in person <br> -Nurses are trained to use the Mister Ed to complete triage <br> -Patient will complete online registration before they visit the clinic |                                                                                                                                                                                
-| steps       | 1. Patient visits clinic <br> 2. Nurse login to the system <br> 3. Nurses find patient information in the system using patient name <br> 4. Nurse complete triaging <br> 5. Nurse logs out |        
-| Variations  | N/A    |                                                                                                                                                                                                       
-| NF          | N/A    |                                                                                                                                                                                                        
+| steps       | 1. Patient visits clinic <br> 2. Nurse login to the system <br> 3. Nurses find patient information in the system using patient name <br> 4. Nurse complete triaging  |                                                                                                                                                                                                                
 | Issues      | What happens if nurses are not available when patient visit clinic?  | 
 
 
@@ -205,12 +203,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | ----------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Description | Create in-person appointment for the patient over the phone calls                |                                                                                                                                              
 | Actors      | Nurse (primary) <br>Patient |
-| Assumptions | -Nurses always answer clinic hotline number <br> -Patients are already registered and completed virtual triage |                                                                                                                                                                                                   | steps       |1. Patient calls clinic hotline number <br>
- 2. Nurse answer the call<br>
- 3. Nurse logon to the system <br>
-4. Nurse searches  for patient information the Mister Ed system using patient name <br>
- 5, Nurse creates new appointment <br>
-6. Nurse updates patient information in the system <br>
+| Assumptions | -Nurses always answer clinic hotline number <br> -Patients are already registered and completed virtual triage |                                                                                                                                                                                                   | steps       |1. Patient calls clinic hotline number <br>2. Nurse answer the call<br>3. Nurse login to the system <br>4. Nurse searches  for patient information the Mister Ed system using patient name <br>5. Nurse creates new appointment <br>6. Nurse updates patient information in the system <br>
 7. System sends a message to the patient with appointment details. |        
 | Variations  |-Nurse may look up the patient details in the system using personal health number <br> -Patients may reach out to nurse via clinic email |                                                                                                                                                                                                       
 | NF          |Performance: All patient requests via clinic hotline number or emails must be answered within 3 hours of request |                                                                                                                                                                                                        
@@ -223,10 +216,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | Description | Nurse records any changes in the patient's condition or treatment |                                                                                                                                              
 | Actors      | Nurse (primary)  |
 | Assumptions | -Nurse have access to the system <br> -Patient have already registered and completed virtual triage |                                                                                                                                                                                
-| steps       | 1. Nurse answers clinic hotline number <br>
- 2. Nurse logon to the system <br>
-3. Nurse searches  for patient information in the system using patient name <br>
- 4. Nurse records any new information |        
+| steps       | 1. Nurse answers clinic hotline number <br> 2. Nurse logon to the system <br>3. Nurse searches  for patient information in the system using patient name <br>4. Nurse records any new information |        
 | Variations  | - Nurses may add any new information when they call an existing patient for follow-up.   |                                                                                                                                                                                                       
 | NF          |  Auditability: Any modification to patient data must be accurately recorded with a date and time   |                                                                                                                                                                                                        
 | Issues      | How can the system maintain confidentiality of patient data?  | 
@@ -243,16 +233,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 | Issues      | How can the system verify that nurses can only access patient data necessary for their role? | 
 
 
- 
-
- 
-
- 
-
-
-
-                           
-                                                             
+                                                                              
 
 
 ### - **Chemist** <br>
