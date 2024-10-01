@@ -177,6 +177,23 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 
 ![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/main/milestone1/Nurse%20usecase%20diagram.png)
 
+<html>
+<body>
+<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-fe9518eb-7fff-2c5e-c1fe-ad710f9a9974"><div dir="ltr" style="margin-left:0pt;" align="left">
+Use Case | 4.1 Assist with Triage
+-- | --
+Description | Nurses assist with triaging patients when they visit clinics.
+Actors | Nurse (primary) Patient
+Assumptions | -Patients will visit clinic when they need to be triaged in person -Nurses are trained to use the Mister Ed to complete triage- Patient will complete online registration before they visit the clinic
+steps | 1. Patient visits clinic 2. Nurse login to the system 3. Nurses find patient information in the system using patient name 4. Nurse complete triaging 5. Nurse logs out
+Variations | N/A
+NF | N/A
+Issues | What happens if nurses are not available when patient visit clinic
+
+</div></b><!--EndFragment-->
+</body>
+</html>
+
 
 ### - **Chemist** <br>
 ![Diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/08ace262bc164ed0faa4d985bfe7e5ec99840ccb/milestone1/Chemist_Diagram.png)
