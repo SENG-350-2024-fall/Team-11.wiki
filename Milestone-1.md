@@ -77,12 +77,50 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 
 
 ### - **Emergency Department (ED)** <br>
+
+
 **Log In:** Access the system to view patient registrations and triage results (Use Case same as **6.1 Admin_Log_in**) <br>
 **Log out:** Log out from Mister Ed System (Use case same as **6.2 Admin_Log_out**) <br>
 **Manage Patient Flow:** Prioritize and manage patient visits based on triage results. <br>
 **Update Status:** Provide real-time updates on ED load and patient status. <br>
 **Communicate with Patients:** Send notifications to patients about their appointment times and any changes. <br>
 **Generate Reports:** Create reports on patient flow, triage outcomes, and ED performance. <br>
+
+Use Case | 2.1 Manage patient flow
+-- | --
+Description | Emergency department determines the order and type of care for patients based on the results in the ED system
+Actors | ED worker, ED System
+Assumptions | There are patients in the ED systemED worker is logged in
+Steps | ED worker looks over the patients in the ED systemED worker edits the queue of patients based on the patient’s symptomsED System updates wait times for each patient in queue
+Variations | N/A
+Issues | Could be automated more with some data processing in the ED system. If an ED worker doesn’t get to the queue in time, should notifications still be sent out to patients?
+
+Use Case | 2.2 Update Status
+-- | --
+Description | Emergency department determines the load of patients in the ED, and updates the ED system
+Actors | ED worker, ED System
+Assumptions | ED worker is logged in
+Steps | ED workers keep track of patient load, and patients coming in and outED worker updates the status in the ED system with patient load
+Variations | If there is a status not related to patient load (i.e. if there’s a patient room that isn’t available or if they’re short staffed), they will also put this in the ED system
+Issues | If information isn’t updated regularly, patients will get wait times that may be incorrect.
+
+Use Case | 2.3 Communicate with patients
+-- | --
+Description | ED worker communicates status of the ED and the patient’s expected wait time through ED system
+Actors | ED System, patient, ED worker
+Assumptions | Patient has filled out information formPatient load and status are up to date
+Steps | ED system gets patient load and status from databaseED system reaches out to client to show their wait time and any issues in the ED that might affect wait times
+Variations | If custom messages need to be sent out, ED workers can manually send messages to patients
+Issues | Patient may not be checking regularly and miss an update on their wait time.
+
+Use Case | 2.4 Generate reports
+-- | --
+Description | Generates reports for patient’s triage, patient load, status, and ED performance from information in database
+Actors | ED System, User
+Assumptions | ED database is up to date
+Steps | User (ED worker or patient) logs inUser clicks on Reports tab           2.1.  List of report options shows up (Triage results,                    Patient load, ED status, ED performance)     3. User selects a report     4. IF user has correct permissions           4.1. ED system contacts database for relevant information           4.2. ED system processes information and displays a report     5. ELSE Pop up says “You do not have the correct permissions              to view this report.”
+Variations | If a user has an account, but has not filled out the form and been triaged, generating a triage results form will also show an error message saying: “You will need to fill out a triage form before you are able to view this report”.
+Issues | Information may be out of date if it isn’t being updated regularly
 
 ### - **Primary Care Clinic (GP)** <br>
 **Log In:** Access the system to view patient registrations and triage results (Use Case same as **6.1 Admin_Log_in**) <br>
