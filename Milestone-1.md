@@ -428,3 +428,5 @@ Issues | Information may be out of date if it isn’t being updated regularly
 **Treesa Sabu -** Responsible for textual descriptions and use case diagram for Nurse actor.
 
 **Myfanwy Warren -** Responsible for textual description for Patient actor use cases, associated diagram for patient, and partial diagrams for Chemist and Admin.
+
+**Cameron Cosbey -** Responsible for textual description and use case diagram for the Emergency Department primary actor.
