@@ -77,7 +77,7 @@ The Mister ED system is designed to reduce crowded and overloaded emergency depa
 
 
 ### - **Emergency Department (ED)** <br>
-
+![Use case error](milestone1/TOzHQiCm44J_TOh5_-q1J321nlIdWKBe0OIySKGjhLYDI4tftMjJungIV4d3czdPtMTOHGc3CGEVGH1Itrz0dLTsy1ADTH2bkWsiFKStqe7Jb0aSKPFDr1wCITPzsfwfEleCLcexEetJBrJqRKfcPpFJc_G-RfKKhB8wsZXFI1QU8-WyoBNwfn-fi-2fYp8iIjwW4sDD9VMY7kC6lqW89N.png) <br>
 
 **Log In:** Access the system to view patient registrations and triage results (Use Case same as **6.1 Admin_Log_in**) <br>
 **Log out:** Log out from Mister Ed System (Use case same as **6.2 Admin_Log_out**) <br>
