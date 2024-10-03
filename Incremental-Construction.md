@@ -1,1 +1,3 @@
-describe the construction goals for the three sprints (Milestone 2, Milestone 3 and Milestone 4
+describe the construction goals for the three sprints (Milestone 2, Milestone 3 and Milestone 4)
+
+This milestone is one of three major design and construction sprints. Your system is not expected to be complete at the end of milestone 2, but defined parts of it should be implemented (Coded). Make sure that you deliberately plan the parts that you want to finish in this "sprint" and code, respectively.
