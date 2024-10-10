@@ -6,4 +6,4 @@ Please add a textual explanation (not just the diagrams).
 
 ## Login Function
 
-![Login-Picture-Error](https://github.com/SENG-350-2024-fall/Team-11/blob/6182ef80fb8fb7dff1206ca5b50d992607460da1/Milestone2/Login_state.png)
+![Login-Picture-Error](https://github.com/SENG-350-2024-fall/Team-11/blob/e3cd4444eb549cee4027d6c410bd28dc6d32fd1e/Milestone2/Login_state.png)
