@@ -7,3 +7,5 @@ Clearly identify the messages exchanged between objects and the sequence in whic
 Additionally, indicate the relationships and dependencies between the objects, ensuring that their roles and interactions are well-defined and aligned with the system's overall functionality. This approach will clearly understand how different parts of the system work together in real-time scenarios. 
 
 Please add a textual explanation (not just the diagrams).
+
+![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/074057e832c2b80609a776283fb1bacd6254c9fa/Milestone2/Collaboration_Diagram%20(1).jpg)
