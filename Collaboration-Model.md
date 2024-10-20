@@ -8,4 +8,4 @@ Additionally, indicate the relationships and dependencies between the objects, e
 
 Please add a textual explanation (not just the diagrams).
 
-![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/074057e832c2b80609a776283fb1bacd6254c9fa/Milestone2/Collaboration_Diagram%20(1).jpg)
+![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/54bdacc7a24514adf8caccf262cf85679e2bc791/Milestone2/Collaboration.jpg)
