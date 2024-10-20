@@ -1,8 +1,6 @@
-# Collaboration Diagram
+This collaboration diagram illustrates the interactions between key objects within the emergency department (ED) system, highlighting how these components work together to facilitate patient care.
 
 ![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/54bdacc7a24514adf8caccf262cf85679e2bc791/Milestone2/Collaboration.jpg)
-
-This collaboration diagram illustrates the interactions between key objects within the emergency department (ED) system, highlighting how these components work together to facilitate patient care.
 
 1. Patient logs in to the ED system using the login method to access their account.
 
