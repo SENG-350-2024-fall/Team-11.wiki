@@ -29,6 +29,8 @@ The Level 0 DFD provides a high-level view of how data flows through the Mister 
 
 ### 5. Process 5.0: Manage Users
 
+![DFD1-5.0-Error](https://github.com/SENG-350-2024-fall/Team-11/blob/54bdacc7a24514adf8caccf262cf85679e2bc791/Milestone2/DFD1_ManageUsers.png)
+
 The Level 1 Data Flow Diagram (DFD 1) outlines the **Manage Users** process, which consists of five key subprocesses: **Register User (5.1)**, **Login User (5.2)**, **Manage User Accounts (5.3)**, **View Audit Logs (5.4)**, and **Logout User (5.5)**. The system utilizes two primary databases: the **User Database**, which stores essential information like usernames, passwords, and roles, and the **Audit Log Database**, which records user activities for monitoring and compliance.
 
 In this process, when a user submits their registration information, it is directed to **5.1 Register User**, where their data is stored in the **User Database**. For logging in, users provide their credentials through **5.2 Login User**. The system validates these credentials against the **User Database** and logs the login attempt in the **Audit Log Database**. If an admin requests to add or delete user accounts, this action occurs in **5.3 Manage User Accounts**, with updates made to the **User Database** and corresponding logs recorded in the **Audit Log Database**.
