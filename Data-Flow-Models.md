@@ -3,3 +3,24 @@ Develop a Level 0 Data Flow Diagram (DFD) that illustrates the overall flow of i
 Then, break down the primary processes into a more detailed Level 1 DFD to show each process's specific interactions and finer details. As part of this breakdown, identify the data stores and data flows to ensure a comprehensive understanding of how information is stored, accessed, and transferred within the system. 
 
 Please add a textual explanation (not just the diagrams).
+
+## Level 0 Data Flow Diagram for the Mister ED System
+
+![DFD0-Unavailable](https://github.com/SENG-350-2024-fall/Team-11/blob/d55413946b84b5300309b281d3ea76590b8a8271/Milestone2/DFD0.png)
+
+The Level 0 DFD provides a high-level view of how data flows through the Mister ED virtual triage system, which is designed to reduce emergency department (ED) overload by directing patients to the most appropriate care options. The diagram illustrates the interactions between patients, healthcare entities, and various system processes.
+
+### 1. Process 1.0: Emergency Cases
+- The patient undergoes virtual triage through Process 1.0, where the system assesses their symptoms and determines the urgency of their condition. The patient's case is then sent to the **Emergency Department (ED)** if the system deems it necessary. The **ED** uses this process to allocate a time for the patient, prioritizing urgent cases to reduce wait times.
+
+### 2. Process 2.0: Provide Medication
+- Once a diagnosis or treatment recommendation is made, Process 1.0 shares the patient's information with **Process 2.0**. If medication is required, this process sends prescription details to the **Chemist**, who dispenses the necessary medication. This helps patients manage symptoms remotely or as part of their treatment plan, reducing unnecessary visits to the ED.
+
+### 3. Process 3.0: Regular Check-Up
+- For non-emergency cases, the system may recommend a regular check-up. In Process 3.0, the **Clinic** contacts the **Patient** to schedule a follow-up. Information about the check-up, such as the **date**, **location**, and **time**, is provided to the patient, ensuring proper coordination between healthcare providers.
+
+### 4. Process 4.0: Provide Care
+- If the virtual triage determines that care from a **Nurse** is required, the **ED** sends a request for patient care to Process 4.0. This process then passes the request to the **Nurse**, who contacts the **Patient** to arrange an appointment. Through this process, patients receive timely care without the need to visit the ED unless necessary.
+
+### 5. Process 5.0: Manage Users
+- Process 5.0 handles user management across the platform. All entities, including **ED**, **Admin**, **Nurse**, **Patient**, **Clinic**, and **Chemist**, use this process to register, log in, or log out. The **Admin** entity has additional permissions, allowing them to manage user accounts (add or delete users) and view **Audit Logs** to monitor system activity.
