@@ -1,3 +1,29 @@
-describe the construction goals for the three sprints (Milestone 2, Milestone 3 and Milestone 4)
+## Milestone 2: Design
+1. Finalize UML Diagrams:
+   - Class Diagram
+   - Collaboration Diagram
+   - Sequence Diagrams
+   - Activity Diagram
+   - State Machine Diagrams
+   - Data Flow Diagrams (DFD)
+   - Entity Relationship Diagram (ERD)
+   - Component Diagram
 
-This milestone is one of three major design and construction sprints. Your system is not expected to be complete at the end of milestone 2, but defined parts of it should be implemented (Coded). Make sure that you deliberately plan the parts that you want to finish in this "sprint" and code, respectively.
+2. Implement Login and Registration Functionality:
+   - Code user registration process.
+   - Code user login process.
+   - Establish user role assignment.
+
+## Milestone 3: Construction 1 
+1. Enhance User Role Functionalities:
+   - Implement features for Patient, ED, Nurse, Chemist, Clinic, and Admin roles.
+
+2. Develop Virtual Triage Process:
+   - Create functionality for managing patient symptoms and treatment recommendations.
+   - Integrate patient notifications related to triage results.
+
+## Milestone 4: Documentation
+1. Integrate System Components:
+   - Ensure smooth interactions and data flows between components.
+2. Finalize Documentation:
+   - Update technical and user documentation.
