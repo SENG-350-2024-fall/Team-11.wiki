@@ -32,7 +32,13 @@ The Level 0 DFD provides a high-level view of how data flows through the Mister 
 
 This Level 1 Data Flow Diagram covers the **Provide Medication** process, which consists of the following subprocesses: **Receive Prescription (2.1)**, **Dispense Medication (2.2)**, **Offer Advice (2.3)**, **Filter Prescriptions (2.4)**, **Coordinate with Providers (2.5)**. The **Prescription Database** is used to store prescription information that can be updated by the emergency department or the pharmacy (Chemist).
 
-This process begins after the patient has completed the virtual triage process and it is determined that they require medication. 
+This process begins after the patient has completed the virtual triage process and it is determined that they require medication. The prescription is submitted to **2.1 Receive Prescription**, where the system captures prescription details and stores them in the **Prescription Database**. The prescription is then processed by **2.2 Dispense Medication**, where the prescription is filled and provided to the patient. 
+
+After, the Chemist has the opportunity to **2.3 Offer Advice** if further guidance or over-the-counter options are required. They offer advice on medication usage for managing the patient's condition. 
+
+To effectively manage prescriptions, **2.4 Filter Prescriptions** organizes prescriptions to ensure patients receive their medication promptly, and that high-priority prescriptions are addressed first.
+
+Finally, **2.5 Coordinate with Providers** ensures ongoing communication with GP (Clinic), nurses, or the Emergency Department regarding the prescription. This step resolves any issues such as missing information or conflicting medications, and keeps providers up to date with patient treatment.
 
 ### 5. Process 5.0: Manage Users
 
