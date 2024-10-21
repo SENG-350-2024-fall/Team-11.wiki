@@ -70,7 +70,7 @@ This diagram involves the following states:
 10. End State
     - The flow is completed when either a) a logged out patient views wait time, b) no care is necessary, c) no options are selected from the triage results, or d) the triage completes and the facility details are provided to the patient.
 ## Update Patient Priority Function
-![priorityqueue](https://github.com/SENG-350-2024-fall/Team-11/blob/f2d025f193019ec9e4ab888731c7e8d9125c2567/Milestone2/queuestate2.png]
+![priorityqueue](https://github.com/SENG-350-2024-fall/Team-11/blob/f2d025f193019ec9e4ab888731c7e8d9125c2567/Milestone2/queuestate2.png)
 
 ## Update patient data function
 
