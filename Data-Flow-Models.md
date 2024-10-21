@@ -27,6 +27,13 @@ The Level 0 DFD provides a high-level view of how data flows through the Mister 
 
 ## Level 1 Data Flow Diagrams
 
+### 2. Process 2.0: Provide MEdication
+![DFD-2.0](https://github.com/SENG-350-2024-fall/Team-11/blob/28601155bb34884f5475693142627f621d978673/Milestone2/DFDMedication.png)
+
+This Level 1 Data Flow Diagram covers the **Provide Medication** process, which consists of the following subprocesses: **Receive Prescription (2.1)**, **Dispense Medication (2.2)**, **Offer Advice (2.3)**, **Filter Prescriptions (2.4)**, **Coordinate with Providers (2.5)**. The **Prescription Database** is used to store prescription information that can be updated by the emergency department or the pharmacy (Chemist).
+
+This process begins after the patient has completed the virtual triage process and it is determined that they require medication. 
+
 ### 5. Process 5.0: Manage Users
 
 ![DFD1-5.0-Error](https://github.com/SENG-350-2024-fall/Team-11/blob/54bdacc7a24514adf8caccf262cf85679e2bc791/Milestone2/DFD1_ManageUsers.png)
