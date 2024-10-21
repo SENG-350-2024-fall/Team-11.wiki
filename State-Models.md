@@ -92,6 +92,33 @@ The diagram for **Manage Patient Flow** involves the following states
 6. End State
    - The process ends when the user finishes managing the patient flow or exits the system
 
-## Update patient data function
+## Update Patient Data function
 
 ![statetransitionforupdatedata](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/statediagram_nurse.png)
+
+The diagram involves the following states:
+
+1. MisterED Website<br>
+   - The process starts when a user (e.g., a Nurse) visits the MisterED website and enters their credentials.<br>
+   - If the credentials are valid, the user is logged in and proceeds to the next state.<br>
+   - If the credentials are invalid, the system stays in the same login state, allowing the user to try again.<br>
+
+2. Patient Records<br>
+   - Once logged in, the user can search for patient reports by entering a `patient_username`.<br>
+   - After entering the `patient_username`, the system retrieves and displays the relevant patient report.<br>
+
+3. Patient Report<br>
+   - The user can view the patient report after a successful search.<br>
+   - There is an option to update the report, which transitions the system to the next state.<br>
+
+4. Edit Patient Report<br>
+   - If the user chooses to update the report, the system switches the report into an editable format.<br>
+   - After making changes, the user is presented with the option to save the changes.<br>
+
+5. Completed Patient Report<br>
+   - After saving the changes, the system processes the updates.<br>
+   - The system moves to the next state, where the updated patient report is displayed.<br>
+
+6. New Patient Report<br>
+   - The system now shows the new version of the patient report, reflecting the recent changes made by the user.<br>
+
