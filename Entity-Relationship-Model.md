@@ -10,11 +10,11 @@ Please add a textual explanation (not just the diagrams).
 
 ![ER_diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/ER_diagram.drawio.png)
 
-# Entities:
+## Entities:
 
-## 1. Patient
+### 1. Patient
 **Attributes:** <br>
-- `Patient_username` (Primary Key) <br>
+- Patient_username (Primary Key) <br>
 - `Patient_email` <br>
 - `Patient_password` <br>
 
