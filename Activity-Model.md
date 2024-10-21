@@ -4,7 +4,7 @@ Please add a textual explanation (not just the diagram).
 
 ## Activity Model for Mister Ed System ##
 
-[!Activity-model](https://github.com/SENG-350-2024-fall/Team-11/blob/28601155bb34884f5475693142627f621d978673/Milestone2/EDActivity.png)
+![Activity-model](https://github.com/SENG-350-2024-fall/Team-11/blob/28601155bb34884f5475693142627f621d978673/Milestone2/EDActivity.png)
 
 This Swimlane Activity Diagram outlines the flow of activity, showing how a patient interacts with the system, how the system manages data, and how healthcare providers such as a GP Clinic or Nurse interacts with the patient.
 
