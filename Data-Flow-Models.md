@@ -40,6 +40,11 @@ To effectively manage prescriptions, **2.4 Filter Prescriptions** organizes pres
 
 Finally, **2.5 Coordinate with Providers** ensures ongoing communication with GP (Clinic), nurses, or the Emergency Department regarding the prescription. This step resolves any issues such as missing information or conflicting medications, and allows for the modification or updating of a prescription in the **Prescription Database**
 
+### 3. Process 3.0: Regular Checkup
+
+![DFD1.3.0](https://github.com/SENG-350-2024-fall/Team-11/blob/0266d302e78da6ca54e64c70a3c1bec719cf0698/Milestone2/DFD1clinic.png)
+
+
 ### 5. Process 5.0: Manage Users
 
 ![DFD1-5.0-Error](https://github.com/SENG-350-2024-fall/Team-11/blob/54bdacc7a24514adf8caccf262cf85679e2bc791/Milestone2/DFD1_ManageUsers.png)
