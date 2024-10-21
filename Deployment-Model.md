@@ -1,12 +1,5 @@
-Create a Deployment Diagram to illustrate the physical architecture of the system. 
-
-Identify the hardware nodes such as servers, databases, client machines, and any external systems or devices involved. 
-
-Specify the software components deployed on each node, including web servers, application servers, and database management systems. 
-
-Define the communication links between these nodes, showing how data flows across the network and which protocols are used. This diagram will provide a clear overview of how the system is physically distributed, the deployment environment, and the interactions between hardware and software components. 
-
-Please add a textual explanation (not just the diagrams).
-
 # Deployment Diagram
 
+![Deployment diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/0dbf54fbba4e6205fe2a9571c8deead6ff544b18/Milestone2/ED%20System%20deployment%20diagram.png)
+
+The main portion of this system will be a website accessible by clients and the emergency department. Clients will be able to access the website, create accounts and fill out forms. The log in information will be sent and stored in the database by the web server.
