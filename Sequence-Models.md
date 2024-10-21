@@ -31,3 +31,20 @@ The triage system sequence diagram shows the interactions between the Patient, t
 7. The Mister Ed system displays the triage results <br>
 8. The patient selects from one or more care options
 9. The Mister Ed system displays the facility and/or contact information for the chosen care option
+
+## Update patient data Function
+![Update-patient data] (https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/Sequence_diagram.png)
+
+The update-patient data sequence diagram shows interactions between the Mister ED system, patient records and database. The update-patient data process involves the following steps:<br>
+1.	The nurse accesses the Mister ED website and clicks "Login."<br>
+2.	The system verifies the login credentials (authentication).<br>
+3.	After successful verification, the nurse enters the patient’s name.<br>
+4.	The system queries the database to check if the patient is already registered.<br>
+5.	If the patient exists, the system retrieves the patient’s record.<br>
+6.	The nurse is able to view the patient’s report.<br>
+7.	The nurse clicks "Update" to make changes to the report.<br>
+8.	The nurse enters the new information and clicks "Save."<br>
+9.	The system stores the new changes in the database.<br>
+10.	Confirmation of successful data storage is sent back to the system.<br>
+11.	The system displays the updated patient record.
+
