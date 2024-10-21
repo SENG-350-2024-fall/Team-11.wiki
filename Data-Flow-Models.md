@@ -38,7 +38,7 @@ After, the Chemist has the opportunity to **2.3 Offer Advice** if further guidan
 
 To effectively manage prescriptions, **2.4 Filter Prescriptions** organizes prescriptions to ensure patients receive their medication promptly, and that high-priority prescriptions are addressed first.
 
-Finally, **2.5 Coordinate with Providers** ensures ongoing communication with GP (Clinic), nurses, or the Emergency Department regarding the prescription. This step resolves any issues such as missing information or conflicting medications, and keeps providers up to date with patient treatment.
+Finally, **2.5 Coordinate with Providers** ensures ongoing communication with GP (Clinic), nurses, or the Emergency Department regarding the prescription. This step resolves any issues such as missing information or conflicting medications, and allows for the modification or updating of a prescription in the **Prescription Database**
 
 ### 5. Process 5.0: Manage Users
 
