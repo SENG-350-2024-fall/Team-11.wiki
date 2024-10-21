@@ -70,3 +70,6 @@ This diagram involves the following states:
 10. End State
     - The flow is completed when either a) a logged out patient views wait time, b) no care is necessary, c) no options are selected from the triage results, or d) the triage completes and the facility details are provided to the patient.
 
+##Update patient data function
+
+![statetransitionforupdatedata](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/statediagram_nurse.png)
