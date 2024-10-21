@@ -44,6 +44,18 @@ Finally, **2.5 Coordinate with Providers** ensures ongoing communication with GP
 
 ![DFD1.3.0](https://github.com/SENG-350-2024-fall/Team-11/blob/0266d302e78da6ca54e64c70a3c1bec719cf0698/Milestone2/DFD1clinic.png)
 
+This Level 1 Data Flow Diagram covers the **Regular Check-Up** process, consisting of the following subprocesses: **Receive Referrals (3.1)**, **Access Patient History** (3.2), **Provide Care (3.3)**, **Update Patient Records (3.4)**, and **Communicate with ED (3.5)**. The **Patient Database** is used to store patient information, including registration details, triage results, and care records, which can be updated by the clinic staff.
+
+The process begins when the clinic receives notifications about patients who have been directed to them instead of the Emergency Department (ED) through **3.1 Receive Referrals**. The clinic logs these referrals into the **Patient Database** for future reference.
+
+Next, the clinic staff engages in **3.2 Access Patient History**, where they retrieve and review the patient's historical data and triage results from the **Patient Database**. This information helps the staff to understand the patient's medical background and assess their current needs.
+
+Following this, in **3.3 Provide Care**, the clinic staff offers appropriate medical care based on the patient's needs and historical data.
+
+After providing care, **3.4 Update Patient Records** is executed to ensure that the patient's records reflect the most recent medical interventions and observations. This step keeps the **Patient Database** current and accurate.
+
+Finally, **3.5 Communicate with ED** facilitates ongoing communication between the clinic and the Emergency Department. This ensures that any necessary follow-ups or referrals are addressed promptly. During this process, any updates regarding patient care or issues such as missing information are communicated, allowing for modifications or updates in the **Patient Database**.
+
 
 ### 5. Process 5.0: Manage Users
 
