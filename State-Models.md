@@ -37,3 +37,36 @@ The diagram involves the following states:
 
 ## Virtual Triage Function
 ![Triage-Picture](https://github.com/SENG-350-2024-fall/Team-11/blob/079a8bad61b201bfed95c9f690e8c401a13f454b/Milestone2/triagestate.png)
+
+This diagram involves the following states:
+
+1. Access Website State
+    - The process begins with the patient accessing the Mister Ed system. If already logged in, the system moves to the Prompt For Symptoms state. If patient is logged out, the system moves to Display Wait Time where an average estimated ED wait time is displayed and the processes is complete.
+
+2. Prompt For Symptoms State
+    - After the patient is logged in, the system displays the virtual triage system for input where the patient can enter symptoms and any medical history
+
+3. Process Triage Results State
+    - Once the patient has submitted the symptoms, the system processes the triage results and generates 1 or more potential care options
+
+4. Display Triage Results State
+    - After the results have been processed, the system moves to one of 3 possible Display Results states. If there is only one possible care option, it goes to Display One Option. For two or more options, it moves to Display Multiple Options, or if no further care is necessary it moves to No Further Care state.
+
+5. Display One Option State
+    - Here, the system displays the recommended care option to the patient from possible options of Emergency Room, Primary Care Clinic, or Nurse. Once this information has been confirmed by the patient, the system moves to the Provide Facility Details state
+
+6. Display Multiple Options State
+   - If multiple care options are available to the patient, this state will display the options for the patient to choose from, then move to the Prompt Select Option State
+
+7. No Further Care State
+    - If it is determined that no further care is necessary, the system displays this information in a message and the process is complete, moving to the end state.
+
+8. Prompt Select Option State
+    - If the patient had multiple care options to choose from, this state prompts the patient to select the preferred care option. After an option has been selected, the system retrieves the facility details for the chosen option and moves to the Provide Facility Details state.
+
+9. Provide Facility Details State
+    - In this state, the patient is provided with facility details which could include contact information or directions to the facility
+
+10. End State
+    - The flow is completed when either a) a logged out patient views wait time, b) no care is necessary, c) no options are selected from the triage results, or d) the triage completes and the facility details are provided to the patient.
+
