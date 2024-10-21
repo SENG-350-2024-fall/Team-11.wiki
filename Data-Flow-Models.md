@@ -48,11 +48,11 @@ This Level 1 Data Flow Diagram covers the **Regular Check-Up** process, consisti
 
 The process begins when the clinic receives notifications about patients who have been directed to them instead of the Emergency Department (ED) through **3.1 Receive Referrals**. The clinic logs these referrals into the **Patient Database** for future reference.
 
-Next, the clinic staff engages in **3.2 Access Patient History**, where they retrieve and review the patient's historical data and triage results from the **Patient Database**. This information helps the staff to understand the patient's medical background and assess their current needs.
+Next, the system moves to **3.2 Access Patient History**, where clinic staff retrieve and review the patient's historical data and triage results from the **Patient Database**. This information helps the staff to understand the patient's medical background and assess their current needs.
 
 Following this, in **3.3 Provide Care**, the clinic staff offers appropriate medical care based on the patient's needs and historical data.
 
-After providing care, **3.4 Update Patient Records** is executed to ensure that the patient's records reflect the most recent medical interventions and observations. This step keeps the **Patient Database** current and accurate.
+After providing care, **3.4 Update Patient Records** is completed to ensure that the patient's records reflect the most recent medical interventions and observations. This step keeps the **Patient Database** current and accurate.
 
 Finally, **3.5 Communicate with ED** facilitates ongoing communication between the clinic and the Emergency Department. This ensures that any necessary follow-ups or referrals are addressed promptly. During this process, any updates regarding patient care or issues such as missing information are communicated, allowing for modifications or updates in the **Patient Database**.
 
