@@ -72,6 +72,26 @@ This diagram involves the following states:
 ## Update Patient Priority Function
 ![priorityqueue](https://github.com/SENG-350-2024-fall/Team-11/blob/f2d025f193019ec9e4ab888731c7e8d9125c2567/Milestone2/queuestate2.png)
 
+The diagram for **Manage Patient Flow** involves the following states
+
+1. Website Login State
+    - The process begins by an authorized user such as ED worker logging in to the Mister Ed website
+
+2. Patient List Display State
+    - Once the user is logged in, they can access the list of patients in the system. The system displays the queue of patients with their priority based on urgency determined from the Virtual Triage process.
+
+3. Patient Details Display State
+   - Once the user selects a specific patient and clicks "View patient", they are brought to a patient information page where they can view associated triage information such as symptoms, medical history, and priority.
+
+4. Queue Edit State
+    - By clicking "Edit priority" in the Patient Details State, the user can update the urgency level of a patient. They can modify the queue based on medical history or symptoms to rearrange the order of patients. If they choose to cancel the edits, the user is brought back to the Patient Details Display state
+
+5. Wait Time Update State
+    - After queue updates are confirmed, the system recalculates the estimated wait times for patients in the queue based on the new order, to ensure patients are provided with an accurate wait time.
+
+6. End State
+   - The process ends when the user finishes managing the patient flow or exits the system
+
 ## Update patient data function
 
 ![statetransitionforupdatedata](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/statediagram_nurse.png)
