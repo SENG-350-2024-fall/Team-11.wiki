@@ -7,6 +7,13 @@
 - Worked on State Diagram for Login function along with its textual description
 - Worked on Collaboration Diagram along with its textual description
 
+**Kaitlyn:**
+- Worked on Class Diagram
+- Worked on Level 1 DFDs for process 2.0 and 3.0 along with their textual description
+- Worked on Sequence diagram for Virtual Triage function along with its textual description
+- Worked on State Diagram for Virtual Triage and Update Patient Priority functions along with textual descriptions
+- Worked on Activity Diagram along with its textual description
+
 ## Milestone 3 Contributions
 
 
