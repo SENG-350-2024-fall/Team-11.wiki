@@ -24,6 +24,12 @@
     - Logout
     - Cookies
 
+**Treesa:**
+-Worked on Class Diagram 
+-Worked on DFD 0 and DFD 1 for Process 4.0:Provide Care
+-Worked on Sequence Diagram for Update Patient Data function along with its textual description 
+-Worked on Entity Relationship Diagram along with its textual description 
+-Worked on State Diagram for Update Patient Data function along with its textual description 
 
 ## Milestone 3 Contributions
 
