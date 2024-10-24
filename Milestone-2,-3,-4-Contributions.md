@@ -27,7 +27,7 @@
 **Treesa:**
 <br>
 - Worked on Class Diagram <br>
-- Worked on DFD 0 and DFD 1 for Process 4.0:Provide Care<br>
+- Worked on DFD 1 for Process 4.0:Provide Care<br>
 - Worked on Sequence Diagram for Update Patient Data function along with its textual description <br>
 - Worked on Entity Relationship Diagram along with its textual description <br>
 - Worked on State Diagram for Update Patient Data function along with its textual description <br>
