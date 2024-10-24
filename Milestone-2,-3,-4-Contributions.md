@@ -14,6 +14,17 @@
 - Worked on State Diagram for Virtual Triage and Update Patient Priority functions along with textual descriptions
 - Worked on Activity Diagram along with its textual description
 
+**Myfanwy:**
+- Made Component Diagram
+- All HTML & CSS work
+- redid JS code
+- Overview of code:
+    - Basic page layout
+    - Login
+    - Logout
+    - Cookies
+
+
 ## Milestone 3 Contributions
 
 
