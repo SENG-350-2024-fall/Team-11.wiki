@@ -56,7 +56,7 @@ After providing care, **3.4 Update Patient Records** is completed to ensure that
 
 Finally, **3.5 Communicate with ED** facilitates ongoing communication between the clinic and the Emergency Department. This ensures that any necessary follow-ups or referrals are addressed promptly. During this process, any updates regarding patient care or issues such as missing information are communicated, allowing for modifications or updates in the **Patient Database**.
 
-### 3. Process 4.0: Provide Care
+### 4. Process 4.0: Provide Care
 
 ![DFD1-4.0](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/DFD1.png)
 ### 5. Process 5.0: Manage Users
