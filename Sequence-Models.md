@@ -59,3 +59,5 @@ The Manage Patient Flow process in the "Mister Ed" system enables authorized ED 
 4. **Edit Queue**: Users can update the urgency level by clicking "Edit Priority" or cancel edits to return to the details view.
 5. **Wait Time Update**: The system recalculates estimated wait times for patients after queue updates.
 6. **End Process**: The process ends when users finish managing patients or exit the system.
+
+
