@@ -54,6 +54,6 @@
 - Condition Monitoring availability tactic discussion
 - State Pattern design pattern discussion
 - tons of minor changes to my own work, making it more readable, nicer to look at, faster, etc
-- added node.js
+- added node.js (for db integration)
 
 ## Milestone 4 Contributions
