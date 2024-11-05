@@ -41,5 +41,9 @@
 - Discussed in wiki how timestamp availability tactic is required and therefore is implemented in our system
 - Implemented Timestamp tactic on Symptom evaluation page
 
-
+**Kaitlyn:**
+- Completed Milestone 2 Level 1 Data Flow Diagram for Process 1.0 - Emergency cases with textual description
+- Implemented Pharmacist Prescription Submission page
+- Implemented Command design pattern and described how it is implemented in prescription submission
+- Implemented Retry availability tactic on prescription submission page and wrote description to explain implementation
 ## Milestone 4 Contributions
