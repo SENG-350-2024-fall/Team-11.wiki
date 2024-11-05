@@ -60,4 +60,5 @@ The Manage Patient Flow process in the "Mister Ed" system enables authorized ED 
 5. **Wait Time Update**: The system recalculates estimated wait times for patients after queue updates.
 6. **End Process**: The process ends when users finish managing patients or exit the system.
 
-
+## Create Appointments Function
+![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/newSequencediagram.drawio.png)
