@@ -31,7 +31,7 @@ We define a command interface with an execute() method to standardize the way co
 - **Concrete Command** 
 The SubmitPrescriptionCommand class implements the command interface. This class takes care of preparing the prescription data and calling necessary methods to handle the submission process.
 
--**Invoker**
+- **Invoker**
 The invoker in this design is the submitPrescription() function, which triggers the command when the user submits the form. It creates a SubmitPrescriptionCommand instance and calls its execute() method, to decouple user interface from submission logic.
 
 This design pattern is beneficial for the pharmacist system as it encapsulates prescription submission process, while maintaining a clear separation between the UI and the logic involved in handling submission. This results in a modular, maintainable code that can adapt to future requirements easily.
