@@ -48,3 +48,14 @@ The update-patient data sequence diagram shows interactions between the Mister E
 10.	Confirmation of successful data storage is sent back to the system.<br>
 11.	The system displays the updated patient record.
 
+## Update Patient Priority Function
+![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/c678979b557e2f3e2c7045658586a7deaeaac427/Milestone2/patient_update.png)
+
+The Manage Patient Flow process in the "Mister Ed" system enables authorized ED workers to efficiently manage patient information and prioritize care based on urgency.
+
+1. **Login**: Authorized users log into the Mister Ed website.
+2. **Patient List**: Users view the patient queue, displaying priority levels based on urgency.
+3. **Patient Details**: Users select a patient to view detailed information (symptoms, medical history, priority).
+4. **Edit Queue**: Users can update the urgency level by clicking "Edit Priority" or cancel edits to return to the details view.
+5. **Wait Time Update**: The system recalculates estimated wait times for patients after queue updates.
+6. **End Process**: The process ends when users finish managing patients or exit the system.
