@@ -32,3 +32,24 @@ The retry mechanism is built into the submitPrescription function. Specifically:
 #### 4. Testing Plan
 To test the functionality of the retry mechanism, I will simulate successful and failed submission attempts and ensure retry mechanism activates, and correct error messages are shown on failure.
 
+### Availability Tactic: Condition Monitoring as an Availability Tactic
+
+#### 1. Criterion for assessment:
+- Response time from database to website.
+- Number of requests completed per second versus number of requests made per second
+- Number of failed requests / total requests.
+- Asserting total uptime. A reasonable number would be 2 nines, as this is a healthcare system. We should aim for one nine for now.
+- Database query times.
+- Regular log checks to ensure few or no outlier logs (exact number of acceptable outliers TBD).
+
+#### 2. Selected Architecture Tactic:
+**Condition Monitoring as an Availability Tactic:** Condition Monitoring is closely related to the Internet of Things (IoT), in which a service provider continually ensures the infrastructure the software system replies upon is available and meeting reasonable uptime, request times, etc.
+
+
+#### 3. Manifestation in Design:
+We use condition monitoring to check our access to our remote server and database at many checkpoints through the code, most notably when retrieving data, but also when checking when users are logged in or not, when accessing a page with confidential information. This can be improved upon by setting up continual checks every X minutes to ensure the database and hosting servers are still running correctly. How frequently has yet to be determined, and would be a group discussion before reaching a final number.
+
+#### 4. Testing Plan
+Through a series of tests, benchmarked and stored now and later. If the test times and results are consistent or improve, we will be meeting our targets. However, if test times decrease, we must improve our services.
+
+These tests will be outlined by list in criterion above (section 1). They should include timed data, as well as total number of requests performed per time period, average requests per second, highest requests per second, and how those different attributes contribute to the criterion metrics (ie, at 300 requests per second, does the server stop responding? If not, at how many rps does it fail? Is this a reasonable load to expect?)
