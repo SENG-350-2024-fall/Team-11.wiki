@@ -50,3 +50,19 @@ Our log in and log out interface is done as so, with the entire website acting a
 - Logged in doctor
 - Logged in nurse
 - Logged in system admin
+
+## Observer Design Pattern
+
+**Overview:**
+The Observer pattern is a behavioral design pattern that establishes a one-to-many relationship between objects, allowing multiple dependent objects (observers) to be notified and updated automatically when the state of a subject changes.
+
+**Implementation in Our Design System:**
+In the file ED_functions.js, I have implemented the Observer pattern through a class named ObserverImplementation. This class facilitates the management of observers by providing methods to add, remove, and notify observers whenever there is a change in the state of the subject.
+
+1. **Subject:**
+   - In this design, the NewPatient class acts as the subject. It represents the incoming patient data that needs to be communicated to other components of the system.
+
+2. **Observers:**
+   -The functions that need to be alerted when a new patient arrives are designated as observers. Currently, the incomingPatient function is the sole observer added to the NewPatient instance. However, the architecture allows for additional services to be incorporated into the observers' list as needed.
+
+This setup ensures that any changes to the patient data are notified to all interested services, enhancing the system's responsiveness and maintaining a clear separation between the subject and its observers.
