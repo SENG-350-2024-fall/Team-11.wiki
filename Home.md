@@ -1,4 +1,4 @@
-Welcome to the Team-11 wiki!
+## Welcome to the Team-11 wiki!
 
 
 Milestone 3 important pages:
