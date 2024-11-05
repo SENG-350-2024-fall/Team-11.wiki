@@ -53,5 +53,7 @@
 - integrated db into codebase (incomplete)
 - Condition Monitoring availability tactic discussion
 - State Pattern design pattern discussion
+- tons of minor changes to my own work, making it more readable, nicer to look at, faster, etc
+- added node.js
 
 ## Milestone 4 Contributions
