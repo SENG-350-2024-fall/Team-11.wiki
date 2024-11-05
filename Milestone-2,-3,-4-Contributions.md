@@ -34,5 +34,12 @@
 
 ## Milestone 3 Contributions
 
+**Isha:**
+- Completed Milestone 2 Sequence Diagram for Update Patient Priority Function with its textual description
+- Described Template Method Design Pattern in general and how it is implemented in Patient Symptom evaluation page
+- Implemented Symptom evaluation page
+- Discussed in wiki how timestamp availability tactic is required and therefore is implemented in our system
+- Implemented Timestamp tactic on Symptom evaluation page
+
 
 ## Milestone 4 Contributions
