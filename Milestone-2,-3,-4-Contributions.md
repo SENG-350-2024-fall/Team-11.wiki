@@ -46,4 +46,12 @@
 - Implemented Pharmacist Prescription Submission page
 - Implemented Command design pattern and described how it is implemented in prescription submission
 - Implemented Retry availability tactic on prescription submission page and wrote description to explain implementation
+
+**Myfanwy:**
+- fixed several login issues
+- organized coding projects for everyone
+- integrated db into codebase (incomplete)
+- Condition Monitoring availability tactic discussion
+- State Pattern design pattern discussion
+
 ## Milestone 4 Contributions
