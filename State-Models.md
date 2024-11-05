@@ -122,3 +122,6 @@ The diagram involves the following states:
 6. New Patient Report<br>
    - The system now shows the new version of the patient report, reflecting the recent changes made by the user.<br>
 
+## Create Appointment function
+
+![statetransitionforcreateappointmentfunction](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/newstatediagram.png)
