@@ -53,3 +53,19 @@ We use condition monitoring to check our access to our remote server and databas
 Through a series of tests, benchmarked and stored now and later. If the test times and results are consistent or improve, we will be meeting our targets. However, if test times decrease, we must improve our services.
 
 These tests will be outlined by list in criterion above (section 1). They should include timed data, as well as total number of requests performed per time period, average requests per second, highest requests per second, and how those different attributes contribute to the criterion metrics (ie, at 300 requests per second, does the server stop responding? If not, at how many rps does it fail? Is this a reasonable load to expect?)
+
+
+### Availability Tactic: Removal from service as an Availability Tactic
+
+#### 1. Questions for Assessment:
+- What impact does removing certain components have on the functionality of other parts of the system?
+- How does the system maintain a smooth user experience when some components are unavailable?
+
+#### 2. Selected Architecture Tactic:
+**Removal from service as an Availability Tactic:** The removal from service tactic allows for testing the system’s handling of component failures and evaluating the user experience under partial outages. This approach also verifies the effectiveness of failover strategies and backup mechanisms, ensuring that essential functions remain accessible, even when some services are offline.
+
+#### 3. Manifestation in Design:
+The removal from services is controlled through flags and toggle functions, which dynamically adjust the availability of various components. These flags serve as availability switches, enabling the simulation of service removal or restoration. Each service has an associated toggle function that changes the flag status to either activate or deactivate the service.
+
+#### 4. Testing Plan:
+The testing process involves using toggle functions to adjust service availability by changing flag states. This approach enables assessment of the overall system’s performance and behavior when certain services are temporarily unavailable.
