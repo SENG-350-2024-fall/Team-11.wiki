@@ -27,6 +27,19 @@ The Level 0 DFD provides a high-level view of how data flows through the Mister 
 
 ## Level 1 Data Flow Diagrams
 
+### 1. Process 1.0: Emergency Cases
+![DFD-1.0](https://github.com/SENG-350-2024-fall/Team-11/blob/a6999e486b8e4a134eea31d0d4a1488013ac9d45/Milestone2/ED_DFD1.png)
+
+This Level 1 Data Flow Diagram describes the Virtual Triage Process, which includes the following subprocesses: **Collect Symptoms (1.1)**, **Assess Symptoms (1.2)**, **Determine Urgency (1.3)**, and **Submit to Emergency Department (1.4)**. The database serves as a key data source, storing patient information, triage results, and clinical criteria, which help guide the assessment and prioritization of cases.
+
+The process begins with **1.1 Collect Symptoms**, where the patient accesses the website and enters their symptoms into the system. This data is temporarily stored and prepared for assessment.
+
+Next, in **1.2 Assess Symptoms**, the system uses the Triage Criteria information from the Database to evaluate the patient’s symptoms. This step involves applying specific algorithms and guidelines to determine potential conditions and associated risk levels.
+
+In **1.3 Determine Urgency**, the system categorizes the patient's case based on urgency, determining whether immediate care is necessary or if a regular consultation would suffice. This process is based on the results of the assessment and triage criteria.
+
+If deemed necessary, **1.4 Submit to Emergency Department** sends the patient's case to the Emergency Department (ED) for further action. This step involves notifying the ED of the patient's condition and prioritizing them within the ED’s scheduling system. Additionally, the patient is notified of the care recommendation and provided with ED facility details.
+
 ### 2. Process 2.0: Provide Medication
 ![DFD-2.0](https://github.com/SENG-350-2024-fall/Team-11/blob/28601155bb34884f5475693142627f621d978673/Milestone2/DFDMedication.png)
 
