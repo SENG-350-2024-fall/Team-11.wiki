@@ -32,6 +32,11 @@
 - Worked on Entity Relationship Diagram along with its textual description <br>
 - Worked on State Diagram for Update Patient Data function along with its textual description <br>
 
+**Cameron:**
+- Created deployment diagram
+- Helped implement the functionality for the log in page
+- Started on mocking code to connect to the database
+
 ## Milestone 3 Contributions
 
 **Isha:**
@@ -55,5 +60,11 @@
 - State Pattern design pattern discussion
 - tons of minor changes to my own work, making it more readable, nicer to look at, faster, etc
 - added node.js (for db integration)
+
+**Cameron:**
+- Implemented and designed AWS database
+- Helped with code to interact with the database
+- Wrote the adapter design pattern
+- Wrote the redundant spare availability tactic
 
 ## Milestone 4 Contributions
