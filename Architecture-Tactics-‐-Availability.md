@@ -69,3 +69,19 @@ The removal from services is controlled through flags and toggle functions, whic
 
 #### 4. Testing Plan:
 The testing process involves using toggle functions to adjust service availability by changing flag states. This approach enables assessment of the overall system’s performance and behavior when certain services are temporarily unavailable.
+
+
+### Availability Tactic: Redundant spare as an Availability Tactic
+
+#### 1. Questions for assessment:
+ - How is the user's experience affected in the loss of data in the system?
+ - Will there be any downtime if a part of the system fails?
+
+#### 2. Selected Architecture Tactic:
+**Redundant spare as an Availability tactic:** The redundant spare tactic allows for a failsafe for all the important data stored by the system. If anything were to go wrong, the redundant spare could be used as a backup to ensure no information is lost.
+
+#### 3. Manifestation in Design:
+The redundant spare is implemented as two separate clusters in AWS to store the information in our database. One is implemented as a primary cluster where read and writes can be performed. The secondary cluster is used as a read only spare for the primary cluster which mirrors any changes made to the primary cluster to uphold consistency. The two clusters are stored in different servers, and if an issue occurs on one of the clusters, the other can be used to restore data without any loss of service. In addition, snapshots will be made regularly for the database so that if any unintended change is made, data can be restored to a previous version.
+
+#### 4. Testing plan:
+To test this tactic, I will make some unwanted changes to the primary database, corrupting some test entries, and make sure that a backup can be restored either from previous snapshots, or from the secondary cluster.
