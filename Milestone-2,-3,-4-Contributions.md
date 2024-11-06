@@ -67,4 +67,12 @@
 - Wrote the adapter design pattern
 - Wrote the redundant spare availability tactic
 
+**Treesa:**
+- Completed Milestone 2 Sequence diagram for create appointment function 
+- Completed Milestone 2 State diagram for create appointment function
+- Implemented observer design pattern and described how it is implemented in ED_function.js
+- Implemented removal from service tactic and described how it is implemented in ED_function.js 
+- Implemented ED and nurse view pages (not complete)
+
+
 ## Milestone 4 Contributions
