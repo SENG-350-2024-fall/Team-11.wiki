@@ -66,3 +66,11 @@ In the file ED_functions.js, I have implemented the Observer pattern through a c
    -The functions that need to be alerted when a new patient arrives are designated as observers. Currently, the incomingPatient function is the sole observer added to the NewPatient instance. However, the architecture allows for additional services to be incorporated into the observers' list as needed.
 
 This setup ensures that any changes to the patient data are notified to all interested services, enhancing the system's responsiveness and maintaining a clear separation between the subject and its observers.
+
+## Adapter Design Pattern
+
+**Overview:**
+The adapter design pattern allows the client to access methods from a class that they would not normally be able to interface with. It provides a translation service to take requests, and "translate" them into calls that a typically inaccessible class or application can understand.
+
+**Implementation in our design system:**
+This design pattern is used frequently throughout the code as many different systems need to communicate with each other. As an example, this is used for communicating with our database stored in the AWS cloud. Typically, local machines are not able to connect to the database, and need to be on the Amazon  Virtual Private Cloud network. At the current moment our system is using an SSH pipeline to redirect connections through this VPC to interact with the database. With this set up, the Node.js code that we are using, can connect directly to the database like it was a normal MongoDB database.
