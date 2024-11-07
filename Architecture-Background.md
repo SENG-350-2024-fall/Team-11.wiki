@@ -27,3 +27,8 @@ This section describes the results of any quantitative or qualitative analyses t
 
 ### Mapping Requirements to Architecture
 This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
+
+## Extras
+Please find all references, glossary terms, and acronyms at the pages below:<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Referenced Materials](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-References)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;[Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-Glossary)
