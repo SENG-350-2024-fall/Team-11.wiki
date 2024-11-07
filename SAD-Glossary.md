@@ -1,5 +1,5 @@
 ## Acronyms
-SAD- Software Architecture Diagram
+**SAD**: _Software Architecture Diagram_<br>
 
 
 ## Definitions
