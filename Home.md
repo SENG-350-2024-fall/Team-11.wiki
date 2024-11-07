@@ -1,6 +1,8 @@
 # Welcome to the Team-11 wiki!
 Find our SAD [here](https://github.com/SENG-350-2024-fall/Team-11/wiki/Software-Architecture-Diagram)!
 
+Find Milestone 4 plan [here](https://github.com/SENG-350-2024-fall/Team-11/wiki/Milestone-4-Plan).
+
 
 ## Milestone 3 important pages:
 
