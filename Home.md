@@ -1,5 +1,5 @@
 # Welcome to the Team-11 wiki!
-Find our SAD [here]()!
+Find our SAD [here](https://github.com/SENG-350-2024-fall/Team-11/wiki/Software-Architecture-Diagram)!
 
 
 ## Milestone 3 important pages:
