@@ -1,4 +1,7 @@
 ## Problem Background
+The sub-parts of this section explain the constraints that provided the significant influence over the architecture.
+
+
 Our main architectural constraints fell into two categories. The first category is the ever-present availability, which becomes especially important in a healthcare context, when people need it the most at odd and sometimes dangerous times. The second category revolves around hardware constraints. This includes uptime and server admin access. An outlier constraint is the time constraint, as we had several deadlines related to and not related to the codebase itself.
 
 ### System Overview
@@ -11,7 +14,7 @@ Software architecture set up the guidelines and basis for all actual code, as we
 
 As the Mister ED system grows, we will have to plan for scaling up. This will not be done until the initial project is complete. This can look like scaling up the database, changing how symptom inputs are processed, having multiple servers running to balance the load, or so on. This will be significantly less planning as to how the systems will interact and more to do with planning for failure of different components, such as having backup databases and having multiple servers where the Mister ED website will be hosted.
 
-### Driving Requirements
+### Driving Requirements**
 This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
 <br>
@@ -26,10 +29,10 @@ These design approaches and patterns were chosen in order to put the majority of
 
 We did not have many rejected architecture decisions. The only ones rejected were a different DB structure of putting everything in one table and rollback as an availability tactic. The rejected DB structure would have been more complicated to use, which could lead to unexpected errors and more work, both of which we wanted to avoid. This was due to both the strongest ideal of minimizing errors and due to time constraints as students. Rollback as an availability tactic was rejected due to time constraints and due to the fact that it could potentially erase or overwrite patient data, leading to missing patient care. This would be unacceptable, and was therefore rejected.
 
-### Analysis Results
+### Analysis Results**
 This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
 
-### Mapping Requirements to Architecture
+### Mapping Requirements to Architecture**
 This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
 
 ## Extras
