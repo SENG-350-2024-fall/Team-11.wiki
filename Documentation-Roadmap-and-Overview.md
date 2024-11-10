@@ -23,6 +23,7 @@ This SAD is organized into the following seven sections:
 
 ## How a View Is Documented
 [to be completed with view details, just a template for a template rn]
+
 Views are documented with the following template:
 
     1. Primary Presentation
