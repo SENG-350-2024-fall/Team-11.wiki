@@ -18,7 +18,7 @@ SAD deadline
    <br>[3.4 Nurse View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Nurse-View)
    <br>[3.5 Chemist (Pharmacist) View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Chemist-(Pharmacist)-View)
    <br>[3.6 Admin View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View)
-4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team-11/wiki/Software-Architecture-Diagram)-treesa (link broken)
+4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team-11/wiki/Mapping-Between-Views)-treesa 
 5. [Referenced Materials](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-References) -to be done by whole group
 6. [Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-Glossary) -to be done by whole group
 
