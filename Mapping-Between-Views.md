@@ -24,8 +24,7 @@
 |Chemist (Pharmacist) View    |Emergency Department View |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
-|Context: Pharmacist interacts with PrescriptionService to provide medication to patients |ED user interacts with PrescriptionService
-to send prescriptions from the GP or Nurse user to the pharmacist|
+|Context: Pharmacist interacts with PrescriptionService to provide medication to patients |ED user interacts with PrescriptionService to send prescriptions from the GP or Nurse user to the pharmacist|
 
 |Nurse View |Emergency Department View |
 | :---          | :---          |
