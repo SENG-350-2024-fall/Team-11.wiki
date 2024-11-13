@@ -12,6 +12,12 @@ SAD deadline
 1. [Documentation Roadmap and Overview](https://github.com/SENG-350-2024-fall/Team-11/wiki/Software-Architecture-Diagram) - Kaitlyn (link broken)
 2. [Architecture Background](https://github.com/SENG-350-2024-fall/Team-11/wiki/Architecture-Background) -Myfanwy
 3. [Views](https://github.com/SENG-350-2024-fall/Team-11/wiki/Software-Architecture-Diagram) -Isha (link broken)
+   <br>[3.1 Patient View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Patient-View)
+   <br>[3.2 Emergency Department (ED) Staff View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Emergency-Department-View)
+   <br>[3.3 Primary Care Clinic (GP) View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Primary-Care-Clinic-(GP)-View)
+   <br>[3.4 Nurse View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Nurse-View)
+   <br>[3.5 Chemist (Pharmacist) View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Chemist-(Pharmacist)-View)
+   <br>[3.6 Admin View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View)
 4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team-11/wiki/Software-Architecture-Diagram)-treesa (link broken)
 5. [Referenced Materials](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-References) -to be done by whole group
 6. [Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-Glossary) -to be done by whole group
