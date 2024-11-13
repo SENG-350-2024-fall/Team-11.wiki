@@ -8,7 +8,7 @@ Additionally, indicate the cardinality of the relationships (one-to-one, one-to-
 
 Please add a textual explanation (not just the diagrams).
 
-![ER_diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/main/Milestone2/ER_diagram.drawio.png)
+![ER_diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/3ca15a270a91c8d9cb44c95f00f9e70b24405ac8/Milestone2/ERD.png)
 
 # Entities:
 
