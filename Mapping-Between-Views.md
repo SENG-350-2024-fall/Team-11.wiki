@@ -3,12 +3,59 @@
 |Manages and assigns user roles |Context: Admin manages chemist user account and account access |
 |Component: user login system |Component: user login system   |
 
+
 | Admin View    |Emergency Department View  |
 | :---          | :---          |
 |Manages and assigns user roles |Context: Admin manages ED user account and account access |
 |Component: user login system |Component: user login system   |
 
+
 |Chemist (Pharmacist) View    |Primary Care Clinic (GP) View |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |Context: Pharmacist interacts with PrescriptionService to provide medication to patients|Context: GP interacts with PrescriptionService to send prescriptions based on symptom evaluation to ED |
+
+
+|Chemist (Pharmacist) View    |Nurse View |
+| :---          | :---          |
+|Component: user login system |Component: user login system   |
+|Context: Pharmacist interacts with PrescriptionService to provide medication to patients |Nurses can interact with PrescriptionService to send prescriptions based on symptom evaluation to the ED |
+
+
+|Chemist (Pharmacist) View    |Emergency Department View |
+| :---          | :---          |
+|Component: user login system |Component: user login system   |
+|Context: Pharmacist interacts with PrescriptionService to provide medication to patients |ED user interacts with PrescriptionService
+to send prescriptions from the GP or Nurse user to the pharmacist|
+
+|Nurse View |Emergency Department View |
+| :---          | :---          |
+|Component: user login system |Component: user login system   |
+|ObserverImplementation interacts with SymptomEvaluator to notify nurses whenever patient symptoms are submitted.|ObserverImplementation interacts with SymptomEvaluator to notify ED whenever patient symptoms are submitted.|
+
+
+|Patient View |Emergency Department View |
+| :---          | :---          |
+|Component: user login system |Component: user login system   |
+|Component: SymptomEvaluator  |Context: ED user is notified whenever a new patient is submitted for evaluation through SymptomEvaluator. |
+
+
+|Patient View |Chemist View |
+| :---          | :---          |
+|Component: user login system |Component: user login system   |
+|Context: pharmacist provide medication to patients  |Component: PrescriptionService    |
+
+
+|Patient View |Primary Care Clinic (GP) View |
+| :---          | :---          |
+|Component: user login system |Component: user login system   |
+|Component: SymptomEvaluator   |GP evaluates patient symptoms submitted via SymptomEvaluator and decides the course of treatment. |
+
+
+|Patient View |Nurse View |
+| :---          | :---          |
+|Component: user login system |Component: user login system   |
+|SymptomEvaluator: patients submit symptoms using Symptom Evaluator |ObserverImplementation – function interacts with Symptom Evaluator to notify nurses whenever patient symptoms are submitted.   |
+|Component: patient records      |Context:  nurses have access to modify patient records based on their interactions with patients  |
+
+
