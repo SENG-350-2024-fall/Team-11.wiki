@@ -1,6 +1,6 @@
 This class diagram outlines the fundamental entities within the emergency department system, detailing their attributes, methods, and relationships. The diagram illustrates how these entities interact with one another, demonstrating the overall functionality and structure of the system. Each class plays a crucial role in facilitating efficient operations within the healthcare environment, ensuring a smooth flow of information and care processes.
 
-![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/54bdacc7a24514adf8caccf262cf85679e2bc791/Milestone2/Class.png)
+![Error](https://github.com/SENG-350-2024-fall/Team-11/blob/e0917a07e299300b8fb414ab7179733a8da65514/Milestone2/Class_Diagram.png)
 
 ## Generalized Class: User
 
