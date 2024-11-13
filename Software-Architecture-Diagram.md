@@ -6,6 +6,12 @@ Sections
 1. [Documentation Roadmap and Overview](https://github.com/SENG-350-2024-fall/Team-11/wiki/Documentation-Roadmap-and-Overview) - Kaitlyn
 2. [Architecture Background](https://github.com/SENG-350-2024-fall/Team-11/wiki/Architecture-Background) -Myfanwy
 3. [Views]() -Isha
-4. [Mapping Between Views]()
+   <br>[3.1 Patient View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Patient-View)
+   <br>[3.2 Emergency Department (ED) Staff View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Emergency-Department-View)
+   <br>[3.3 Primary Care Clinic (GP) View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Primary-Care-Clinic-(GP)-View)
+   <br>[3.4 Nurse View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Nurse-View)
+   <br>[3.5 Chemist (Pharmacist) View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Chemist-(Pharmacist)-View)
+   <br>[3.6 Admin View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View)
+4. [Mapping Between View]()
 5. [Referenced Materials](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-References)
 6. [Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-Glossary)
