@@ -14,12 +14,22 @@ Software architecture set up the guidelines and basis for all actual code, as we
 
 As the Mister ED system grows, we will have to plan for scaling up. This will not be done until the initial project is complete. This can look like scaling up the database, changing how symptom inputs are processed, having multiple servers running to balance the load, or so on. This will be significantly less planning as to how the systems will interact and more to do with planning for failure of different components, such as having backup databases and having multiple servers where the Mister ED website will be hosted.
 
-### Driving Requirements**
+### Driving Requirements
 Primary functional requirements include:
-- Reducing unnecessary load on the ER
-- 
+- System must reduce unnecessary load on the ER by directing patients elsewhere when necessary
+- System must reduce load on intake nurses in the ER
+- System must not show patient details to users who are not logged in and have correct access
+- System must 
 
-This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
+Primary quality attributes include:
+- Reliability: Users must not have issues accessing the site due to login errors or other issues
+- Availability: Users must be able to access MisterED at all times and with prompt service
+- Speed: Users must be able to get answers from MisterED quickly to ensure prompt medical attention
+- Correctness: Users not see only necessary information, and all necessary information
+
+Primary design constraints include:
+- Infrastructure: We have had issues with the database, we must ensure it is properly accessible and available at all times
+- Privacy laws: The system must not violate The Personal Information Protection and Electronic Documents Act (PIPEDA)
 
 <br>
 
