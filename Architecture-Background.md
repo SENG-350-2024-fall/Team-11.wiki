@@ -15,6 +15,10 @@ Software architecture set up the guidelines and basis for all actual code, as we
 As the Mister ED system grows, we will have to plan for scaling up. This will not be done until the initial project is complete. This can look like scaling up the database, changing how symptom inputs are processed, having multiple servers running to balance the load, or so on. This will be significantly less planning as to how the systems will interact and more to do with planning for failure of different components, such as having backup databases and having multiple servers where the Mister ED website will be hosted.
 
 ### Driving Requirements**
+Primary functional requirements include:
+- Reducing unnecessary load on the ER
+- 
+
 This section lists the functional requirements quality attributes and design constraints. It may point to a separate requirements document.
 
 <br>
@@ -27,9 +31,11 @@ Five design patterns were used, see more detail [here](https://github.com/SENG-3
 
 These design approaches and patterns were chosen in order to put the majority of the work on the database, and to allow for several different user types with minimal amounts of pages needed in order to succeed. The Mister ED system is not excessively complicated, but needs to take several inputs and format outputs for different user types. Therefore, we had a lot of freedom in which approaches to take, putting our focus on making database connections clean, quick, easy, and reliable. We wanted to eliminate as many potential sources of error to make a seamless experience for all users. We did this by focusing on ways to streamline data collection as that could be our greatest source of errors.
 
-We did not have many rejected architecture decisions. The only ones rejected were a different DB structure of putting everything in one table and rollback as an availability tactic. The rejected DB structure would have been more complicated to use, which could lead to unexpected errors and more work, both of which we wanted to avoid. This was due to both the strongest ideal of minimizing errors and due to time constraints as students. Rollback as an availability tactic was rejected due to time constraints and due to the fact that it could potentially erase or overwrite patient data, leading to missing patient care. This would be unacceptable, and was therefore rejected.
+We did not have many rejected architecture decisions. The only ones rejected were a different DB structure of putting everything in one table and rollback as an availability tactic. The rejected DB structure would have been more complicated to use, which could lead to unexpected errors and more work, both of which we wanted to avoid. Additionally, more information than necessary would be available at multiple stages. This was due to both the strongest ideal of minimizing errors and due to time constraints as students. Rollback as an availability tactic was rejected due to time constraints and due to the fact that it could potentially erase or overwrite patient data, leading to missing patient care. This would be unacceptable, and was therefore rejected.
 
 ### Analysis Results**
+
+
 This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
 
 ### Mapping Requirements to Architecture**
