@@ -21,7 +21,7 @@ SAD deadline
 4. [Mapping Between Views](https://github.com/SENG-350-2024-fall/Team-11/wiki/Mapping-Between-Views)-treesa (TBD if correct)
 5. [Referenced Materials](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-References) -to be done by whole group
 6. [Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-Glossary) -to be done by whole group
-7. [Reviews](https://github.com/SENG-350-2024-fall/Team-11/wiki/Review-for-Architecture-Package)
+7. [Reviews](https://github.com/SENG-350-2024-fall/Team-11/wiki/Review-for-Architecture-Package)<br>
 One of **Treesa** & Cameron please claim Mapping between views, other please help where needed (members needing help please ask in Discord)
 
 <br>
