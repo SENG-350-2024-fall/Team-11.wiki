@@ -30,13 +30,13 @@ General User Functions
 - Profile management: viewing, editing, and deleting user details.
 - Receiving and viewing important system notifications.
 
-## Patient Requirements
+#### Patient Requirements
 - Requesting and completing a virtual triage to assess their health.
 - Viewing the results of their triage and associated recommendations.
 - Checking available capacity at nearby Emergency Departments (EDs).
 - Accessing their health history and appointment schedule.
 
-## Emergency Department (ED) Requirements
+#### Emergency Department (ED) Requirements
 - Logging into the system to view patient registrations and triage results.
 - Logging out of the system when done.
 - Managing patient flow and prioritizing care based on triage data.
@@ -44,7 +44,7 @@ General User Functions
 - Communicating with patients to confirm appointments and provide updates.
 - Generating reports on patient care and ED performance.
 
-## Primary Care Clinic (GP) Requirements
+#### Primary Care Clinic (GP) Requirements
 - Accessing patient registrations and triage results upon login.
 - Logging out when finished.
 - Receiving patient referrals and providing appropriate care.
@@ -52,14 +52,14 @@ General User Functions
 - Updating patient records after providing care.
 - Coordinating follow-ups and communications with the ED.
 
-## Nurse Requirements
+#### Nurse Requirements
 - Viewing patient registrations and triage results after logging in.
 - Assisting with virtual triage assessments as needed.
 - Following up with patients to ensure they follow triage recommendations.
 - Scheduling in-person appointments for patients over the phone.
 - Updating medical records and checking on patient wait times.
 
-## Chemist Requirements
+#### Chemist Requirements
 - Secure login to the system for access to patient prescriptions.
 - Logging out once tasks are complete.
 - Receiving prescriptions and dispensing medication to patients.
@@ -67,7 +67,7 @@ General User Functions
 - Filtering and organizing prescriptions based on urgency and status.
 - Coordinating with GPs and EDs on patient prescriptions and treatment plans.
 
-## Admin Requirements
+#### Admin Requirements
 - Managing system access through secure login and logout.
 - Viewing, adding, and managing user accounts.
 - Disabling or deleting user accounts when necessary.
