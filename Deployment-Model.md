@@ -1,5 +1,3 @@
-# Deployment Diagram
-
 ![Deployment diagram](https://github.com/SENG-350-2024-fall/Team-11/blob/01af8795cf1f54d977b2ef5dc833aeb90ed3df79/Milestone2/Allocation.png)
 
 This deployment model outlines the mapping of components to the resources in the system, detailing the interaction between the hardware, application layer, and user devices.
