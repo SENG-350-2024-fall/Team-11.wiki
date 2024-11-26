@@ -17,6 +17,10 @@
 | Application Layer: Database Adapter System | Elements: DatabaseAdapter                |
 | Application Layer: User Role System      | Elements: Role, Admin, Nurse, Patient, ED, Chemist, PrimaryCareClinic |
 
+| [Allocation View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Allocation-View) | [Component and Connecters View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Component-and-Connecters-View)  |
+|----------------------------------------|--------------------------------------------------|
+| Element: Application Layer             | Components: Symptom Evaluation System, Prescription Command System, Notification System, Database Adapter System, User Role System |
+
 
 | Admin View    |Chemist (Pharmacist) View  |
 | :---          | :---          |
