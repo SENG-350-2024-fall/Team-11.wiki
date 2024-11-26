@@ -22,59 +22,59 @@
 | Element: Application Layer             | Components: Symptom Evaluation System, Prescription Command System, Notification System, Database Adapter System, User Role System |
 
 
-| Admin View    |Chemist (Pharmacist) View  |
+| [Admin View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View)|[Chemist (Pharmacist) View ](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View) |
 | :---          | :---          |
 |Manages and assigns user roles |Context: Admin manages chemist user account and account access |
 |Component: user login system |Component: user login system   |
 
-| Admin View    |Emergency Department View  |
+| [Admin View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View)  |[Emergency Department View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Emergency-Department-View) |
 | :---          | :---          |
 |Manages and assigns user roles |Context: Admin manages ED user account and account access |
 |Component: user login system |Component: user login system   |
 
 
-|Chemist (Pharmacist) View    |Primary Care Clinic (GP) View |
+|[Chemist (Pharmacist) View ](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View)  |[Primary Care Clinic (GP) View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Primary-Care-Clinic-(GP)-View)|
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |Context: Pharmacist interacts with PrescriptionService to provide medication to patients|Context: GP interacts with PrescriptionService to send prescriptions based on symptom evaluation to ED |
 
 
-|Chemist (Pharmacist) View    |Nurse View |
+|[Chemist (Pharmacist) View ](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View) |[Nurse View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Nurse-View) |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |Context: Pharmacist interacts with PrescriptionService to provide medication to patients |Nurses can interact with PrescriptionService to send prescriptions based on symptom evaluation to the ED |
 
 
-|Chemist (Pharmacist) View    |Emergency Department View |
+|[Chemist (Pharmacist) View ](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View)    |[Emergency Department View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Emergency-Department-View) |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |Context: Pharmacist interacts with PrescriptionService to provide medication to patients |ED user interacts with PrescriptionService to send prescriptions from the GP or Nurse user to the pharmacist|
 
-|Nurse View |Emergency Department View |
+|[Nurse View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Nurse-View) |[Emergency Department View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Emergency-Department-View)  |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |ObserverImplementation interacts with SymptomEvaluator to notify nurses whenever patient symptoms are submitted.|ObserverImplementation interacts with SymptomEvaluator to notify ED whenever patient symptoms are submitted.|
 
 
-|Patient View |Emergency Department View |
+|[Patient View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Patient-View) |[Emergency Department View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Emergency-Department-View) |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |Component: SymptomEvaluator  |Context: ED user is notified whenever a new patient is submitted for evaluation through SymptomEvaluator. |
 
 
-|Patient View |Chemist View |
+|[Patient View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Patient-View)|[Chemist (Pharmacist) View ](https://github.com/SENG-350-2024-fall/Team-11/wiki/Admin-View) |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |Context: pharmacist provide medication to patients  |Component: PrescriptionService    |
 
 
-|Patient View |Primary Care Clinic (GP) View |
+|[Patient View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Patient-View) |[Primary Care Clinic (GP) View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Primary-Care-Clinic-(GP)-View) |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |Component: SymptomEvaluator   |GP evaluates patient symptoms submitted via SymptomEvaluator and decides the course of treatment. |
 
 
-|Patient View |Nurse View |
+|[Patient View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Patient-View) |[Nurse View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Nurse-View)  |
 | :---          | :---          |
 |Component: user login system |Component: user login system   |
 |SymptomEvaluator: patients submit symptoms using Symptom Evaluator |ObserverImplementation – function interacts with Symptom Evaluator to notify nurses whenever patient symptoms are submitted.   |
