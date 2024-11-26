@@ -6,6 +6,15 @@
 | Elements: DatabaseAdapter, AWSDatabase   | Component: Database Adapter System      |
 | Elements: NewPatient, Observer, IncomingPatientObservser | Component: Notification System         |
 
+| [Allocation View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Allocation-View)| [Module View (Class Diagram)](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram)) |
+|------------------------------------------|------------------------------------------|
+| Hardware/Infrastructure Layer: AWS Cloud | Elements: AWSDatabase                    |
+| Application Layer: Symptom Evaluation System | Elements: SymptomEvaluator, SpecificSymptomEvaluator |
+| Application Layer: Prescription Command System | Elements: SubmitPrescriptionCommand, SubmitPrescriptionInvoker |
+| Application Layer: Notification System   | Elements: NewPatient, Observer, IncommingPatientObservser |
+| Application Layer: Database Adapter System | Elements: DatabaseAdapter                |
+| Application Layer: User Role System      | Elements: Role, Admin, Nurse, Patient, ED, Chemist, PrimaryCareClinic |
+
 
 | Admin View    |Chemist (Pharmacist) View  |
 | :---          | :---          |
