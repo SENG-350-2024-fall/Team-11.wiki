@@ -1,10 +1,12 @@
-|[Module View (Class Diagram)](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram))|[Component and Connecters View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Component-and-Connecters-View)              |
-|------------------------------------------|-----------------------------------------|
-| Elements: SymptomEvaluator, SpecificSymptomEvaluator | Component: Symptom Evaluation System     |
-| Elements: SubmitPrescriptionCommand, SubmitPrescriptionInvoker | Component: Prescription Command System |
-| Elements: Role, Admin, Nurse, Patient, ED, Chemist, PrimaryCareClinic | Component: User Role System            |
-| Elements: DatabaseAdapter, AWSDatabase   | Component: Database Adapter System      |
-| Elements: NewPatient, Observer, IncomingPatientObservser | Component: Notification System         |
+
+|[Component and Connecters View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Component-and-Connecters-View) | [Module View (Class Diagram)](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram))                         |
+|-----------------------------------------|------------------------------------------|
+| Component: Symptom Evaluation System    | Elements: SymptomEvaluator, SpecificSymptomEvaluator |
+| Component: Prescription Command System  | Elements: SubmitPrescriptionCommand, SubmitPrescriptionInvoker |
+| Component: User Role System             | Elements: Role, Admin, Nurse, Patient, ED, Chemist, PrimaryCareClinic |
+| Component: Database Adapter System      | Elements: DatabaseAdapter, AWSDatabase   |
+| Component: Notification System          | Elements: NewPatient, Observer, IncommingPatientObservser |
+
 
 | [Allocation View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Allocation-View)| [Module View (Class Diagram)](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram)) |
 |------------------------------------------|------------------------------------------|
