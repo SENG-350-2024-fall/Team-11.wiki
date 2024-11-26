@@ -1,4 +1,4 @@
-| [Module View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram) | [Component & Connector View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Component-and-Connecters-View)              |
+|[Module View (Class Diagram)](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram))|[Component and Connecters View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Component-and-Connecters-View)              |
 |------------------------------------------|-----------------------------------------|
 | Elements: SymptomEvaluator, SpecificSymptomEvaluator | Component: Symptom Evaluation System     |
 | Elements: SubmitPrescriptionCommand, SubmitPrescriptionInvoker | Component: Prescription Command System |
