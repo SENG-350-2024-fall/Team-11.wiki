@@ -1,3 +1,12 @@
+| [Module View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram) | [Component & Connector View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Component-and-Connecters-View)              |
+|------------------------------------------|-----------------------------------------|
+| Elements: SymptomEvaluator, SpecificSymptomEvaluator | Component: Symptom Evaluation System     |
+| Elements: SubmitPrescriptionCommand, SubmitPrescriptionInvoker | Component: Prescription Command System |
+| Elements: Role, Admin, Nurse, Patient, ED, Chemist, PrimaryCareClinic | Component: User Role System            |
+| Elements: DatabaseAdapter, AWSDatabase   | Component: Database Adapter System      |
+| Elements: NewPatient, Observer, IncomingPatientObservser | Component: Notification System         |
+
+
 | Admin View    |Chemist (Pharmacist) View  |
 | :---          | :---          |
 |Manages and assigns user roles |Context: Admin manages chemist user account and account access |
