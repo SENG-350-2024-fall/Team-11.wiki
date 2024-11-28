@@ -27,3 +27,8 @@
    - Ensure smooth interactions and data flows between components.
 2. Finalize Documentation:
    - Update technical and user documentation.
+3. Database update
+   - Had to be redone twice this milestone due to previous db provider archiving utility without clear notice
+   - Login/out working
+   - upload symptoms (NOT WORKING!!!!)
+   - most other basic db functionality (aka all missing functionality from milestone 3) working
