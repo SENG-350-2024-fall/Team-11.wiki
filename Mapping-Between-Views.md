@@ -6,7 +6,7 @@
 | Component: User Role System             | Elements: Role, Admin, Nurse, Patient, ED, Chemist, PrimaryCareClinic |
 | Component: Database Adapter System      | Elements: DatabaseAdapter, AWSDatabase   |
 | Component: Notification System          | Elements: NewPatient, Observer, IncommingPatientObservser |
-
+<br>
 
 | [Allocation View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Allocation-View)| [Module View (Class Diagram)](https://github.com/SENG-350-2024-fall/Team-11/wiki/Module-View-(Class-Diagram)) |
 |------------------------------------------|------------------------------------------|
