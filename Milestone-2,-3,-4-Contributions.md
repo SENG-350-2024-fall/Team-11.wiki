@@ -76,3 +76,8 @@
 
 
 ## Milestone 4 Contributions
+**Isha:** 
+- Completed and documented all the Views section of SAD
+- Updated ERD, Class Diagram, Deployment and Component Diagram
+- Did Review 1 with Team 13
+- Documented all the reviews on SAD
