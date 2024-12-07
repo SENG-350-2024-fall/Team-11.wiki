@@ -22,7 +22,7 @@ This SAD is organized into the following seven sections:
   - [Referenced Materials](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-References) and [Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-Glossary) provide reference information. [Referenced Materials](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-References) provides look-up information for documents that are cited elsewhere in this SAD. [Glossary and Acronyms](https://github.com/SENG-350-2024-fall/Team-11/wiki/SAD-Glossary) is an index of architectural elements and relations giving their definition, and where each is used in this SAD.
 
 ## How a View Is Documented
-[to be completed with view details, just a template for a template rn]
+
 
 Views are documented with the following template:
 
