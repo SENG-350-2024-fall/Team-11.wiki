@@ -81,3 +81,8 @@
 - Updated ERD, Class Diagram, Deployment and Component Diagram
 - Did Review 1 with Team 13
 - Documented all the reviews on SAD
+
+**Treesa:**
+- Completed Mapping between views section of SAD
+- Completed Implementation of ED, nurse and clinic user pages 
+
