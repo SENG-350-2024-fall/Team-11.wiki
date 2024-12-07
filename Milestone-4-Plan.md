@@ -9,7 +9,7 @@ Cameron finishes setting up functional database
 
 ## Tuesday, November 12th:
 SAD deadline
-1. [Documentation Roadmap and Overview](https://github.com/SENG-350-2024-fall/Team-11/wiki/Documentation-Roadmap-and-Overview) - Kaitlyn (to be updated with specific view details once view finished updating)
+1. [Documentation Roadmap and Overview](https://github.com/SENG-350-2024-fall/Team-11/wiki/Documentation-Roadmap-and-Overview) - Kaitlyn
 2. [Architecture Background](https://github.com/SENG-350-2024-fall/Team-11/wiki/Architecture-Background) -Myfanwy (partially complete!)
 3. Views -Isha (to be fixed, see discord!)
    <br>[3.1 Patient View](https://github.com/SENG-350-2024-fall/Team-11/wiki/Patient-View)
