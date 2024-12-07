@@ -97,12 +97,10 @@ These design approaches and patterns were chosen in order to put the majority of
 We did not have many rejected architecture decisions. The only ones rejected were a different DB structure of putting everything in one table and rollback as an availability tactic. The rejected DB structure would have been more complicated to use, which could lead to unexpected errors and more work, both of which we wanted to avoid. Additionally, more information than necessary would be available at multiple stages. This was due to both the strongest ideal of minimizing errors and due to time constraints as students. Rollback as an availability tactic was rejected due to time constraints and due to the fact that it could potentially erase or overwrite patient data, leading to missing patient care. This would be unacceptable, and was therefore rejected.
 
 ### Analysis Results**
+No major feedback provided from Group 2 and Group 13. Both cited adequate C&C views, and suggested updates to our old database plan, which were implemented. One group focused on our views being lacking, which were then entirely rewritten. Overall, very simple analysis, and results adequately and rapidly fixed.
 
-
-This section describes the results of any quantitative or qualitative analyses that have been performed that provide evidence that the software architecture is fit for purpose. If an Architecture Tradeoff Analysis Method evaluation has been performed, it is included in the analysis sections of its final report. This section refers to the results of any other relevant trade studies, quantitative modeling, or other analysis results.
-
-### Mapping Requirements to Architecture**
-This section describes the requirements (original or derived) addressed by the software architecture, with a short statement about where in the architecture each requirement is addressed.
+### Mapping Requirements to Architecture
+Please see mapping between views, as it covers all details far better than this section ever could.
 
 ## Extras
 Please find all references, glossary terms, and acronyms at the pages below:<br>
