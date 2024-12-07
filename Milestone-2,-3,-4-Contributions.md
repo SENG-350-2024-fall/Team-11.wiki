@@ -86,3 +86,11 @@
 - Completed Mapping between views section of SAD
 - Completed Implementation of ED, nurse and clinic user pages 
 
+**Myfanwy**
+- SAD Architecture Background
+- 1/2 of Design reviews, added both to SAD
+- db setup
+- redone most of the js code
+- set up db connection
+- organized majority of communication
+- setup and enforcement of Milestone 4 planned timeline
