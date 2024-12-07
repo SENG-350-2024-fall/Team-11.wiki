@@ -4,14 +4,14 @@ This SAD specifies the software architecture for the Mister ED Virtual Triage Sy
 
 The document details the software architecture, which is comprised of the system's core components, their externally visible properties, and the interactions among them. "Externally visible properties" refers to aspects like performance, availability, and reliability, which are observable by other components or users and influence the system's behavior. Non-architectural details, internal implementations that don't impact component interactions, are documented separately.
 
-The software architecture emphasizes how system elements relate to each other. This architecture is presented through different views, such as Allocation view, Admin view. For example, [**specific view example and how it works**].
+The software architecture emphasizes how system elements relate to each other. This architecture is presented through different views, such as Allocation view, or Admin view. 
 
 Architecture views help to clarify specific perspective, such as Admin vs Chemist (Pharmacist). Together, these views form a comprehensive architecture blueprint. The Mister ED system architecture prioritizes availability and modularity, allowing for continuous user access and adaptability in the healthcare context. This ensures that the system meets critical healthcare needs by facilitating effective triage and recommendation processes.
 
 
 ## How the SAD Is Organized
 
-**[to be completed with links to views/mapping]**
+
 This SAD is organized into the following seven sections:
 
  - This Documentation Roadmap and Overview provides information about this document and its intended audience. It provides the roadmap and document overview. Every reader who wishes to find information relevant to the software architecture described in this document should begin by reading this section, which describes how the document is organized, and where information may be found.
